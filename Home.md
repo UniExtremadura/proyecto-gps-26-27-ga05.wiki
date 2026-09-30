@@ -1,9 +1,9 @@
 # Memoria del Proyecto (Marco del Proyecto)
 
 ## 1. Perfil de la Empresa
-**Nombre:** Web Solutions SL
-**Misión corporativa:** Aplicar la transformación digital y soporte web para empresas de gestión de eventos y/o venta de entradas a actividades culturales.
-**Contexto de la empresa y mercado:** Operamos en un mercado donde el sector cultural demanda autonomía tecnológica. Nuestro público objetivo son pequeñas y medianas empresas organizadoras de eventos, teatros y promotores que actualmente dependen de plataformas de terceros (con altas comisiones) o gestionan reservas manualmente.
+**Nombre:** Web Solutions SL. <br>
+**Misión corporativa:** Aplicar la transformación digital y soporte web para empresas de gestión de eventos y/o venta de entradas a actividades culturales. <br>
+**Contexto de la empresa y mercado:** Operamos en un mercado donde el sector cultural demanda autonomía tecnológica. Nuestro público objetivo son pequeñas y medianas empresas organizadoras de eventos, teatros y promotores que actualmente dependen de plataformas de terceros (con altas comisiones) o gestionan reservas manualmente. <br>
 **Catálogo de servicios:**
 * Desarrollo de plataformas de Ticketing a medida y sin intermediarios.
 * Sistemas de gestión de aforos y accesos (entradas digitales y validación QR).
