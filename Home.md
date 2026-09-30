@@ -1,14 +1,14 @@
 # Memoria del Proyecto (Marco del Proyecto)
 
 ## 1. Perfil de la Empresa
-**Nombre:** Web Solutions SL. <br>
-**Misión corporativa:** Aplicar la transformación digital y soporte web para empresas de gestión de eventos y/o venta de entradas a actividades culturales. <br>
-**Contexto de la empresa y mercado:** Operamos en un mercado donde el sector cultural demanda autonomía tecnológica. Nuestro público objetivo son pequeñas y medianas empresas organizadoras de eventos, teatros y promotores que actualmente dependen de plataformas de terceros (con altas comisiones) o gestionan reservas manualmente. <br>
+**Nombre:** Web Solutions SL.
+**Misión corporativa:** Aplicar la transformación digital y soporte web para empresas de gestión de eventos y/o venta de entradas a actividades culturales.
+**Contexto de la empresa y mercado:** Web Solutions SL opera en un mercado donde el sector cultural y de ocio demanda cada vez más autonomía tecnológica. Nuestro público objetivo son pequeñas y medianas empresas organizadoras de eventos, teatros, promotores de conciertos, festivales y entidades culturales que actualmente dependen de plataformas de venta de terceros (las cuales imponen altas comisiones) o que gestionan sus reservas de forma manual e ineficiente.
 **Catálogo de servicios:**
-* Desarrollo de plataformas de Ticketing a medida y sin intermediarios.
-* Sistemas de gestión de aforos y accesos (entradas digitales y validación QR).
-* Consultoría de transformación digital cultural.
-* Mantenimiento y soporte técnico de alta disponibilidad ante picos de demanda.
+* Desarrollo de plataformas de Ticketing a medida: Creación de sistemas web propios para la reserva y venta de entradas sin intermediarios.
+* Sistemas de gestión de aforos y accesos: Soluciones de software para el control de asistencia, generación y validación de entradas digitales (códigos QR) y monitorización de recintos en tiempo real.
+* Consultoría de transformación digital cultural: Asesoría técnica para modernizar los procesos internos de entidades promotoras de eventos.
+* Mantenimiento y soporte técnico de alta disponibilidad: Monitorización y escalabilidad de servidores para asegurar que las plataformas web no colapsen ante picos de demanda masivos.
 
 ## 2. Visión del Producto (Subsonic Festival)
 *Toda la especificación detallada se encuentra en los archivos `mission.md` y `goals.md` del repositorio.*
@@ -20,49 +20,48 @@ El desarrollo del proyecto se calculará para **6 semanas de ejecución real** (
 
 | Rol | Miembro | Coste/Hora | Justificación del coste |
 |---|---|---|---|
-| **Product Owner** | Javier García | 35 €/h | Perfil estratégico responsable de maximizar el valor y definir el alcance. Evita desarrollos innecesarios. |
-| **Tech Lead** | Álvaro Martín | 35 €/h | Máximo responsable de la arquitectura y viabilidad tecnológica. Mitiga riesgos y deuda técnica. |
-| **Scrum Master** | Jaime Arias | 30 €/h | Perfil centrado en la facilitación, protección del proceso y eliminación de bloqueos del equipo. |
-| **DevOps / QA** | Manuel Carvajal | 30 €/h | Rol especializado en automatización y control de calidad. Reduce el trabajo manual del resto. |
-| **Developer** | Justo Cilleros | 25 €/h | Fuerza base de desarrollo. Dedicación intensiva a la escritura de código apoyándose en las directrices. |
+| **Product Owner** | Javier García Espina | 35 €/hora | Perfil estratégico responsable de maximizar el valor y definir el alcance. Evita desarrollos innecesarios.|
+| **Tech Lead** | Álvaro Martín Rodríguez | 35 €/hora | Máximo responsable de la arquitectura y viabilidad tecnológica. Mitiga riesgos y deuda técnica a largo plazo.|
+| **Scrum Master** | Jaime Arias Rodríguez | 30 €/hora | Perfil centrado en la facilitación, protección del proceso y eliminación de bloqueos.|
+| **DevOps / QA** | Manuel Carvajal Tarifa | 30 €/hora | Rol especializado en automatización y control de calidad. Su coste se justifica por el ahorro económico de detectar errores en fases tempranas.|
+| **Developer** | Justo Cilleros Rodríguez | 25 €/hora | Fuerza base de desarrollo. Dedicación intensiva a la escritura de código apoyándose en las directrices técnicas.|
 
 ## 4. Team Charter (Acuerdos de Trabajo)
 El equipo ha establecido los siguientes acuerdos de convivencia y trabajo:
 
-* **Comunicación Asíncrona:** WhatsApp (coordinación diaria/urgente, respuesta < 12h) y Correo electrónico (envío de documentos, respuesta < 24h).
-* **Comunicación Síncrona:** Reuniones presenciales o videollamadas (Discord/Teams) para ceremonias Scrum.
-* **Reuniones y Horarios:** Mínimo una reunión semanal presencial (miércoles 9:30h - 11:30h) para seguimiento de tareas y planificación.
-* **Disponibilidad y Ausencias:** Asistencia obligatoria. Las ausencias (>48h de inactividad) deben notificarse con al menos 1 día de antelación.
-* **Toma de Decisiones:** Mayoría simple valorando las ideas de todos. Obligatorio documentar decisiones técnicas clave en la Wiki o en `constitution.md`.
-* **Gestión de Conflictos:** Prioridad al éxito del proyecto por encima de individualidades. Entorno de respeto mutuo sin tolerar faltas de respeto.
-* **Acuerdos de Calidad y WIP:** Máximo 2 tareas en progreso (WIP) por persona simultáneamente. El código/documentación debe ser revisado por una persona ajena al autor (Pull Requests).
-* **Incumplimientos:** Si un miembro está inactivo 3 días sin justificar, el SM intervendrá. Si persiste, se notificará al profesor.
-* **Señales de Alerta (Bloqueos):** Si no hay avance en 24h, es obligatorio notificar "alerta de bloqueo". El SM y el Tech Lead organizarán una sesión rápida de desbloqueo colaborativo.
+* **Comunicación Asíncrona:** WhatsApp (coordinación diaria y avisos urgentes, respuesta < 12 horas) y Correo electrónico (comunicaciones externas formales, respuesta < 24 horas).
+* **Comunicación Síncrona:** Reuniones presenciales o videoconferencias/llamadas grupales (Discord/Teams) para las ceremonias Scrum.
+* **Reuniones y Horarios:** Mínimo una reunión semanal (miércoles 9:30h a 11:30h presencialmente) para discutir avances y planificar el trabajo.
+* **Disponibilidad y Ausencias:** Asistencia obligatoria a todas las reuniones. Cualquier ausencia o indisponibilidad superior a 48 horas deberá notificarse con al menos 1 día de antelación.
+* **Toma de Decisiones:** Decisiones sobre arquitectura o herramientas por mayoría simple, teniendo en cuenta a todos los miembros. Documentación obligatoria en la Wiki o en `constitution.md`.
+* **Gestión de Conflictos:** Prioridad al éxito del proyecto por encima de las ideas individuales. Entorno agradable y colaborativo, bajo ningún concepto se permitirán faltas de respeto.
+* **Acuerdos de Calidad y WIP:** Ningún miembro tendrá asignadas en progreso más de 2 tareas simultáneamente. Revisión de código/documentación garantizada por una persona ajena al autor.
+* **Incumplimientos:** Si un miembro no da señales de vida durante 3 días sin justificar, el SM contactará por privado. Si el silencio persiste o las tareas críticas siguen sin entregarse, se notificará al profesor.
+* **Señales de Alerta (Bloqueos):** Si un integrante no avanza durante un periodo de 24 horas, debe notificar "alerta de bloqueo" por WhatsApp para iniciar una sesión rápida de resolución colaborativa con el Tech Lead y el SM.
 
 ## 5. Metodología y Planificación de Capacidad
 El equipo utilizará **Scrum** como marco de referencia, trabajando con **iteraciones (Sprints) de 1 semana** que comenzarán los miércoles. 
 
-Para planificar la viabilidad, se ha calculado la capacidad real (Horas-Esfuerzo Disponible) teniendo en cuenta una dedicación base de 4 horas diarias, descontando el tiempo de otras asignaturas, tiempo personal (15%) y actividades de gestión asociadas a cada rol:
+Para planificar la viabilidad, se ha calculado la capacidad real (Horas-Esfuerzo Disponible) partiendo de la disponibilidad diaria de cada integrante, descontando el tiempo de otros proyectos (entre 1h y 1.5h), tiempo personal e imprevistos (entre 0.25h y 0.75h) y actividades de gestión administrativa (entre 0.25h y 1.25h) asociadas a cada rol:
 
 | Miembro (Rol) | Esfuerzo Diario (h) | Capacidad Sprint (1 sem) | Capacidad Total (6 sem) |
 |---|---|---|---|
-| Javier (PO) | 1,0 h | 5,0 h | 30,0 h |
-| Jaime (SM) | 1,0 h | 5,0 h | 30,0 h |
-| Álvaro (TL) | 1,0 h | 5 h | 30,0 h |
-| Manuel (QA) | 1,5 h | 7,5 h | 45,0 h |
-| Justo (Dev) | 1,75 h | 8,75 h | 52,5 h |
-| **TOTAL EQUIPO** | **6,5 h / día** | **32,5 horas / sprint** | **195 HORAS TOTALES** |
+| Javier (PO) | 1h | 5h | 30h |
+| Jaime (SM) | 1h | 5h | 30h |
+| Álvaro (TL) | 2h | 10h | 60h |
+| Manuel (QA) | 2.25h | 11.25h | 67.5h |
+| Justo (Dev) | 3.25h | 16.25h | 97.5h |
+| **TOTAL EQUIPO** | **9.5h / día** | **47.5h / sprint** | **285 HORAS TOTALES** |
 
-El coste económico total del proyecto se derivará de estas 195 horas estimadas multiplicadas por las tarifas de cada rol, lo cual conformará la línea base económica en los siguientes hitos.
-
+El coste económico total del proyecto se derivará de estas 285 horas productivas totales multiplicadas por las tarifas de cada rol, lo cual conformará la línea base económica en los siguientes hitos.
 ## 6. Presupuesto Base del Proyecto
-A partir de la capacidad total estimada (195 horas para las 6 semanas de desarrollo) y las tarifas asignadas a cada rol, el presupuesto base de ejecución para el desarrollo de **Subsonic Festival** es el siguiente:
+A partir de la capacidad total estimada (285 horas para las 6 semanas de ejecución real) y las tarifas asignadas a cada rol, el presupuesto base de ejecución para el desarrollo de **Subsonic Festival** es el siguiente:
 
 | Rol | Miembro | Horas Totales | Tarifa | Coste Total |
 |---|---|---|---|---|
-| **Product Owner** | Javier García | 30,0 h | 35 €/h | 1.050,00 € |
-| **Scrum Master** | Jaime Arias | 30,0 h | 30 €/h | 900,00 € |
-| **Tech Lead** | Álvaro Martín | 37,5 h | 35 €/h | 1.312,50 € |
-| **DevOps / QA** | Manuel Carvajal | 45,0 h | 30 €/h | 1.350,00 € |
-| **Developer** | Justo Cilleros | 52,5 h | 25 €/h | 1.312,50 € |
-| **TOTAL PROYECTO** | | **195,0 h** | | **5.925,00 €** |
+| **Product Owner** | Javier García Espina | 30,0 h | 35 €/hora | 1.050,00 € |
+| **Scrum Master** | Jaime Arias Rodríguez | 30,0 h | 30 €/hora | 900,00 € |
+| **Tech Lead** | Álvaro Martín Rodríguez | 60,0 h | 35 €/hora | 2.100,00 € |
+| **DevOps / QA** | Manuel Carvajal Tarifa | 67,5 h | 30 €/hora | 2.025,00 € |
+| **Developer** | Justo Cilleros Rodríguez | 97,5 h | 25 €/hora | 2.437,50 € |
+| **TOTAL PROYECTO** | | **285,0 h** | | **8.512,50 €** |
