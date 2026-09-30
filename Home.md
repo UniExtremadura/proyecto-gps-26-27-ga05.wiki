@@ -1,4 +1,4 @@
-# Memoria del Proyecto - Hito 1 (Marco del Proyecto)
+# Memoria del Proyecto (Marco del Proyecto)
 
 ## 1. Perfil de la Empresa
 **Nombre:** Web Solutions SL
