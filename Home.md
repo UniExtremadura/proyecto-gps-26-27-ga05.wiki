@@ -48,7 +48,7 @@ Para planificar la viabilidad, se ha calculado la capacidad real (Horas-Esfuerzo
 |---|---|---|---|
 | Javier (PO) | 1,0 h | 5,0 h | 30,0 h |
 | Jaime (SM) | 1,0 h | 5,0 h | 30,0 h |
-| Álvaro (TL) | 1,25 h | 6,25 h | 37,5 h |
+| Álvaro (TL) | 1,0 h | 5 h | 30,0 h |
 | Manuel (QA) | 1,5 h | 7,5 h | 45,0 h |
 | Justo (Dev) | 1,75 h | 8,75 h | 52,5 h |
 | **TOTAL EQUIPO** | **6,5 h / día** | **32,5 horas / sprint** | **195 HORAS TOTALES** |
