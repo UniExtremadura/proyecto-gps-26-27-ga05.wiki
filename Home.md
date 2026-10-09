@@ -136,3 +136,20 @@ proyecto-gps-26-27-ga05/
         │   └── spec.md                 # Historias US-009 a US-013
         └── EP-005-administracion-y-seguridad/
             └── spec.md                 # Historias US-014 a US-017
+
+## 10. Auditoría de Requisitos y Trazabilidad de IA
+
+De acuerdo con las normativas del proyecto, el catálogo inicial de requisitos fue sometido a una revisión crítica utilizando agentes especializados de IA (`requirements-reviewer.agent.md`). 
+
+El equipo ha analizado el informe de evaluación (versión `v01`) generado por el agente y ha tomado las siguientes decisiones sobre los bloqueos y riesgos detectados, garantizando que la autoridad sobre el producto recae siempre en los miembros humanos del equipo:
+
+| Agente e ID | Entrada (Snapshot) | Propuesta / Riesgo Detectado | Justificación de la IA y del Equipo | Decisión del Equipo |
+| :--- | :--- | :--- | :--- | :--- |
+| **requirements-reviewer (F01)** | `EP-001/spec.md` (US-001) | Aclarar la invalidación del token JWT en el servidor al hacer logout. | La invalidación solo en cliente genera ambigüedad y un posible riesgo de seguridad con sesiones reutilizadas. | **Aceptada** |
+| **requirements-reviewer (F02)** | `EP-001/spec.md` (US-003)<br>`EP-003/spec.md` (US-009) | Añadir criterios de aceptación para fallos en la edición de perfil y reglas de publicación. | Faltan validaciones de error (ej. cambio de correo incorrecto) y roles autorizados para transiciones de estado. | **Aceptada** |
+| **requirements-reviewer (F03)** | `EP-002/spec.md` (US-006, US-008) | Especificar entorno, herramienta y condiciones de medición para los RNF de tiempo de carga. | Sin definir el entorno de prueba, métricas como "<100 ms" o "LCP <2,0s" no son verificables. | **Aceptada** |
+| **requirements-reviewer (F04)** | `EP-005/spec.md` (US-018) | Eliminar referencias a integraciones PCI-DSS y datos de pago reales. | Contradice el archivo `goals.md` y las exclusiones del proyecto, que exigen operar únicamente con datos ficticios. | **Aceptada** |
+| **requirements-reviewer (F05)** | `EP-003/spec.md` (US-009)<br>`EP-004/spec.md` (US-012) | Localizar o eliminar dependencias no encontradas (US-002, US-011). | Las historias US-002 y US-011 sí existen en el backlog global del equipo, pero no se han documentado en Git por la limitación de detallar un máximo de 7 historias. | **Rechazada** |
+| **requirements-reviewer (F06)** | Varias historias | Añadir límites de dominio incompletos (búsquedas vacías, aforo cero, umbrales). | Para no exceder el tamaño de la práctica, se detallarán únicamente los casos de error más críticos para el negocio. | **Aceptada con cambios** |
+| **requirements-reviewer (F07)** | US-006, US-008, US-009, US-018 | Dividir las historias para cumplir con una mejor granularidad (heurística INVEST). | En lugar de crear más documentos `.md`, se granulará el trabajo dividiendo estas historias en tareas más pequeñas directamente en el Excel de planificación. | **Aceptada con cambios** |
+| **requirements-reviewer (F08)** | US-006, US-012, US-018 | Confirmar el uso de integraciones externas supuestas (Redis, CDN, SMTP, TLS). | Se especificará en las restricciones de las historias si estos servicios son dependencias reales o simulaciones. | **Aceptada con cambios** |
