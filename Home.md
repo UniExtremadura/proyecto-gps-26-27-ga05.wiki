@@ -137,6 +137,8 @@ proyecto-gps-26-27-ga05/
         └── EP-005-administracion-y-seguridad/
             └── spec.md                 # Historias US-014 a US-017
 
+---
+
 ## 10. Auditoría de Requisitos y Trazabilidad de IA
 
 De acuerdo con las normativas del proyecto, el catálogo inicial de requisitos fue sometido a una revisión crítica utilizando agentes especializados de IA (`requirements-reviewer.agent.md`). 
