@@ -116,7 +116,7 @@ Para garantizar entregas consistentes y alineadas con el *Team Charter*, se han 
  
 ## 9. Estructura y Trazabilidad del Repositorio
  
-Toda la documentación técnica del proyecto se encuentra centralizada en las siguientes rutas oficiales del repositorio:
+Toda la documentación técnica y archivos de planificación del proyecto se encuentran centralizados en las siguientes rutas oficiales del repositorio:
  
 ```text
 proyecto-gps-26-27-ga05/
@@ -124,6 +124,10 @@ proyecto-gps-26-27-ga05/
 │   └── memory/
 │       └── constitution.md             # Reglas del proyecto y gobierno
 ├── docs/
+│   ├── organization/
+│   │   ├── Planificacion_Subsonic_Festival.xlsx  # Hoja maestra de planificación
+│   │   ├── Planificacion_Sprints.pod             # Diagrama de Gantt por Iteraciones
+│   │   └── Planificacion_Epicas.pod              # Diagrama de Gantt por Épicas
 │   └── quality/
 │       ├── definition-of-ready.md      # Criterios de entrada a desarrollo
 │       └── definition-of-done.md       # Criterios de aceptación y merge
@@ -141,7 +145,6 @@ proyecto-gps-26-27-ga05/
         │   └── spec.md                 # Historias US-009 a US-013
         └── EP-005-administracion-y-seguridad/
             └── spec.md                 # Historias US-014 a US-017
-```
  
 ---
  
@@ -173,3 +176,62 @@ Al igual que en la fase anterior, el equipo ha analizado detenidamente el inform
 | **initial-planning-reviewer (P01)** | Excel Planificación (US-001 a US-017) y Capacidad | Reevaluar la asignación de historias en la iteración IT-001 e IT-002. | Existe una sobrecarga crítica. IT-001 suma 122 h-p y IT-002 suma 66 h-p, superando con creces la capacidad efectiva máxima del equipo (47,5 h-p por Sprint). | **Aceptada** (Se redistribuirán las historias hacia los Sprints posteriores para aplanar la curva de esfuerzo). |
 | **initial-planning-reviewer (P02)** | Excel Planificación y `goals.md` | Aclarar la duración del horizonte del proyecto y el número de Sprints. | Se declaran 6 semanas (285 horas totales), pero el catálogo solo asigna tareas a 3 iteraciones (IT-001, IT-002 e IT-003), lo que descuadra el total. | **Aceptada con cambios** (Se ajustará el Excel para reflejar la distribución en los 6 Sprints o adaptar la duración de cada iteración). |
 | **initial-planning-reviewer (P03)** | Excel Planificación y archivos `spec.md` | Unificar y corregir las estimaciones y dependencias de US-008, US-009 y US-012. | Los datos de esfuerzo e iteraciones reflejados en el Excel de planificación no coinciden con los documentados previamente en sus respectivos archivos de especificación. | **Aceptada** (Se actualizarán los archivos de especificación para que coincidan exactamente con la fuente principal del Excel). |
+
+---
+
+```markdown
+## 12. Planificación Operativa del Proyecto (Hito 4 - ProjectLibre)
+
+Para materializar la ejecución del proyecto **Subsonic Festival**, el equipo ha formalizado la programación de actividades en la herramienta **ProjectLibre**, produciendo dos modelos de visualización complementarios e integrando la asignación de recursos y costes reales.
+
+### 12.1 Entregables de Planificación
+Toda la planificación oficial del Hito 4 se encuentra publicada en el repositorio local bajo la ruta `docs/organization/`:
+1. **`Planificacion_Subsonic_Festival.xlsx`:** Hoja de cálculo maestra que contiene el catálogo de requisitos, la descomposición de Historias de Usuario en Tareas (`TK`), la asignación de roles y la matriz de capacidad.
+2. **`Planificacion_Sprints.pod`:** Archivo oficial de ProjectLibre estructurado temporalmente en **6 Iteraciones (Sprints `IT-001` a `IT-006`)** de 1 semana de duración.
+3. **`Planificacion_Epicas.pod`:** Archivo oficial de ProjectLibre estructurado funcionalmente por **Épicas (`EP-001` a `EP-005`)** junto con un bloque de **Management**.
+
+### 12.2 Consolidación de la Línea Base de Tiempo y Costes
+Mientras que las Secciones 5 y 6 aprueban la **Capacidad Teórica Máxima y Presupuesto Base de Ejecución** (**285,0 horas / 8.512,50 €**), la programación detallada de tareas operativas en ProjectLibre consolida las actividades concretas asignadas al equipo:
+- **Esfuerzo Programado en Cronograma:** **276 horas** (228 h-p de desarrollo técnico + 48 h-p de ceremonias de gestión Scrum).
+- **Coste Programado en Cronograma:** **8.200,00 €**.
+- **Reserva de Contingencia Económica Disponible:** **9,0 horas / 312,50 €** no asignadas a tareas fijas, manteniendo el colchón financiero dentro de la envolvente presupuestaria aprobada.
+- **Calendario Real de Ejecución:** Inicio el **14 de octubre de 2026** a las 8:00 h y finalización el **3 de noviembre de 2026** a las 13:00 h (**14,5 días laborables** de trabajo continuo).
+- **Ausencia de Sobreasignación:** Todos los miembros del equipo disponen de asignaciones dentro de sus umbrales de trabajo diario.
+
+### 12.3 Planificación por Iteraciones (Vista Sprints)
+El modelo estructurado por Sprints organiza el trabajo en 52 filas jerárquicas garantizando que cada iteración cuenta con sus ceremonias de *Sprint Planning & Grooming* (4 h), *Sprint Review* (2 h) y *Sprint Retrospective* (2 h):
+
+| Sprint / Iteración | Esfuerzo (h) | Presupuesto (€) | Historias / Tareas Desarrolladas | Fechas de Ejecución |
+| :--- | :---: | :---: | :--- | :---: |
+| **IT-001: Autenticación y Usuarios** | 48 h | 1.420,00 € | US-001 (TK-001-1..3), US-002 (TK-002-1..3), US-004 (TK-004-1..4) | 14/10/26 – 19/10/26 |
+| **IT-002: Descubrimiento y Publicación** | 40 h | 1.165,00 € | US-006 (Catálogo/Búsqueda), US-008 (Publicación Eventos) | 19/10/26 – 21/10/26 |
+| **IT-003: Recintos y Administración** | 42 h | 1.225,00 € | US-009 (Reserva Recintos), US-014 (Gestión Global Admin) | 21/10/26 – 23/10/26 |
+| **IT-004: Merchandising y Perfil** | 50 h | 1.420,00 € | US-010 (Venta Merch), US-011 (Alertas Stock), US-013 (Ventas), US-003 (Perfil) | 23/10/26 – 28/10/26 |
+| **IT-005: Ciberseguridad y Cuenta** | 48 h | 1.480,00 € | US-016 (Inyecciones/Rate-limit), US-017 (Encriptación), US-005 (Reset Password) | 28/10/26 – 30/10/26 |
+| **IT-006: Rendimiento y Analítica** | 48 h | 1.490,00 € | US-007 (Carga Veloz), US-015 (Dashboard Analítico), US-012 (Historial Festivales) | 30/10/26 – 03/11/26 |
+| **TOTAL CRONOGRAMA** | **276 h** | **8.200,00 €** | **17 Historias / 24 Tareas + 18 Ceremonias Scrum** | **14/10/26 – 03/11/26** |
+
+### 12.4 Planificación por Épicas Funcionales (Vista Épicas)
+El segundo modelo reorganiza las Historias de Usuario bajo sus correspondientes Épicas de negocio, extrayendo las tareas de gestión Scrum hacia un bloque general de `Management`:
+
+| Épica / Bloque Funcional | Esfuerzo (h) | Presupuesto (€) | Alcance de Requisitos |
+| :--- | :---: | :---: | :--- |
+| **Management: Gestión y Scrum** | 48 h | 1.500,00 € | Reuniones de Planning, Review y Retrospective de los 6 Sprints |
+| **EP-001: Autenticación y Usuarios** | 54 h | 1.540,00 € | US-001, US-002, US-004, US-003, US-005 |
+| **EP-002: Descubrimiento y Catálogo** | 30 h | 940,00 € | US-006, US-007 |
+| **EP-003: Eventos y Entradas** | 18 h | 495,00 € | US-008 |
+| **EP-004: Servicios para Proveedores** | 60 h | 1.740,00 € | US-009, US-010, US-011, US-012, US-013 |
+| **EP-005: Administración y Seguridad** | 66 h | 1.985,00 € | US-014, US-015, US-016, US-017 |
+| **TOTAL CRONOGRAMA** | **276 h** | **8.200,00 €** | **5 Épicas + Bloque de Gestión de Proyecto** |
+
+### 12.5 Trazabilidad Visual y Diagramas de Gantt
+A continuación se incluyen las capturas de pantalla de la planificación validada extraídas directamente de ProjectLibre:
+
+#### Diagrama de Gantt por Sprints (`Planificacion_Sprints.pod`)
+![Diagrama de Gantt por Sprints](https://raw.githubusercontent.com/proyecto-gps-26-27-ga05/proyecto-gps-26-27-ga05/main/docs/organization/gantt_sprints.png)
+
+#### Diagrama de Gantt por Épicas (`Planificacion_Epicas.pod`)
+![Diagrama de Gantt por Épicas](https://raw.githubusercontent.com/proyecto-gps-26-27-ga05/proyecto-gps-26-27-ga05/main/docs/organization/gantt_epicas.png)
+
+#### Asignación de Recursos y Ausencia de Sobreasignación
+![Asignación de Recursos](https://raw.githubusercontent.com/proyecto-gps-26-27-ga05/proyecto-gps-26-27-ga05/main/docs/organization/recursos_asignacion.png)
