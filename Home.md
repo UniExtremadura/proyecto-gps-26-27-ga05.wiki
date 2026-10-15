@@ -145,7 +145,8 @@ proyecto-gps-26-27-ga05/
         │   └── spec.md                 # Historias US-009 a US-013
         └── EP-005-administracion-y-seguridad/
             └── spec.md                 # Historias US-014 a US-017
- 
+ ```
+
 ---
  
 ## 10. Auditoría de Requisitos y Trazabilidad de IA
@@ -179,16 +180,15 @@ Al igual que en la fase anterior, el equipo ha analizado detenidamente el inform
 
 ---
 
-```markdown
 ## 12. Planificación Operativa del Proyecto (Hito 4 - ProjectLibre)
 
 Para materializar la ejecución del proyecto **Subsonic Festival**, el equipo ha formalizado la programación de actividades en la herramienta **ProjectLibre**, produciendo dos modelos de visualización complementarios e integrando la asignación de recursos y costes reales.
 
 ### 12.1 Entregables de Planificación
-Toda la planificación oficial del Hito 4 se encuentra publicada en el repositorio local bajo la ruta `docs/organization/`:
+Toda la planificación oficial del Hito 4 se encuentra publicada en el repositorio local bajo la ruta `docs/`:
 1. **`Planificacion_Subsonic_Festival.xlsx`:** Hoja de cálculo maestra que contiene el catálogo de requisitos, la descomposición de Historias de Usuario en Tareas (`TK`), la asignación de roles y la matriz de capacidad.
-2. **`Planificacion_Sprints.pod`:** Archivo oficial de ProjectLibre estructurado temporalmente en **6 Iteraciones (Sprints `IT-001` a `IT-006`)** de 1 semana de duración.
-3. **`Planificacion_Epicas.pod`:** Archivo oficial de ProjectLibre estructurado funcionalmente por **Épicas (`EP-001` a `EP-005`)** junto con un bloque de **Management**.
+2. **`Subsonic_Festival-Planificacion_Sprints.pod`:** Archivo oficial de ProjectLibre estructurado temporalmente en **6 Iteraciones (Sprints `IT-001` a `IT-006`)** de 1 semana de duración.
+3. **`Subsonic_Festival-Planificacion_Epicas.pod`:** Archivo oficial de ProjectLibre estructurado funcionalmente por **Épicas (`EP-001` a `EP-005`)** junto con un bloque de **Management**.
 
 ### 12.2 Consolidación de la Línea Base de Tiempo y Costes
 Mientras que las Secciones 5 y 6 aprueban la **Capacidad Teórica Máxima y Presupuesto Base de Ejecución** (**285,0 horas / 8.512,50 €**), la programación detallada de tareas operativas en ProjectLibre consolida las actividades concretas asignadas al equipo:
@@ -227,11 +227,13 @@ El segundo modelo reorganiza las Historias de Usuario bajo sus correspondientes 
 ### 12.5 Trazabilidad Visual y Diagramas de Gantt
 A continuación se incluyen las capturas de pantalla de la planificación validada extraídas directamente de ProjectLibre:
 
-#### Diagrama de Gantt por Sprints (`Planificacion_Sprints.pod`)
-![Diagrama de Gantt por Sprints](https://raw.githubusercontent.com/proyecto-gps-26-27-ga05/proyecto-gps-26-27-ga05/main/docs/organization/gantt_sprints.png)
+#### Diagrama de Gantt por Sprints (`Subsonic_Festival-Planificacion_Sprints.pod`)
+<img width="1310" height="900" alt="CapturaDePantalla_Subsonic_Festival-Planificacion_Sprints" src="https://github.com/user-attachments/assets/34ca0999-b90d-4a94-81b7-1dfa4f711e5b" />
 
-#### Diagrama de Gantt por Épicas (`Planificacion_Epicas.pod`)
-![Diagrama de Gantt por Épicas](https://raw.githubusercontent.com/proyecto-gps-26-27-ga05/proyecto-gps-26-27-ga05/main/docs/organization/gantt_epicas.png)
+
+#### Diagrama de Gantt por Épicas (`Subsonic_Festival-Planificacion_Epicas.pod`)
+<img width="1252" height="901" alt="CapturaDePantalla_Subsonic_Festival-Planificacion_Epicas" src="https://github.com/user-attachments/assets/add16559-4f76-44c9-a04b-0ac2e8596144" />
+
 
 #### Asignación de Recursos y Ausencia de Sobreasignación
-![Asignación de Recursos](https://raw.githubusercontent.com/proyecto-gps-26-27-ga05/proyecto-gps-26-27-ga05/main/docs/organization/recursos_asignacion.png)
+<img width="1491" height="161" alt="Captura DePantalla_Subsonic_Festival-Recursos" src="https://github.com/user-attachments/assets/8b133e89-144c-4775-9840-b069c9f3fe5a" />
