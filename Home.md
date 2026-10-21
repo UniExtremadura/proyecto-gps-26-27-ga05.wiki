@@ -238,7 +238,7 @@ A continuación se incluyen las capturas de pantalla de la planificación valida
 #### Asignación de Recursos y Ausencia de Sobreasignación
 <img width="1491" height="161" alt="Captura DePantalla_Subsonic_Festival-Recursos" src="https://github.com/user-attachments/assets/8b133e89-144c-4775-9840-b069c9f3fe5a" />
 
-## 13. Práctica 2: Gestión y Planificación del Proyecto en Jira Software
+## 13. Gestión y Planificación del Proyecto en Jira Software
 
 ### 13.1. Proceso de Configuración Seguido
 Para trasladar la planificación de **Subsonic Festival** a Jira Software, el equipo ha seguido el siguiente flujo de trabajo:
