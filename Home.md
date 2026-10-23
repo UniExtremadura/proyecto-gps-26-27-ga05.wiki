@@ -237,3 +237,7 @@ A continuación se incluyen las capturas de pantalla de la planificación valida
 
 #### Asignación de Recursos y Ausencia de Sobreasignación
 <img width="1491" height="161" alt="Captura DePantalla_Subsonic_Festival-Recursos" src="https://github.com/user-attachments/assets/8b133e89-144c-4775-9840-b069c9f3fe5a" />
+
+---
+### ➡️ Siguiente Paso
+👉 **[Continuar a la Sección 13: Gestión y Planificación del Proyecto en Jira Software ➔](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
