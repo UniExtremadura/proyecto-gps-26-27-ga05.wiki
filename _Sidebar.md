@@ -1,6 +1,6 @@
 ### Navegación de la Wiki
 
-* **[🏠 Home — Memoria del Proyecto](Home)**
+* **[Home — Memoria del Proyecto](Home)**
   * **Fase 1:** Perfil, Visión y Equipo (1–4)
   * **Fase 2:** Metodología, Capacidad y Presupuesto (5–6)
   * **Fase 3:** Requisitos y Calidad (7–9)
