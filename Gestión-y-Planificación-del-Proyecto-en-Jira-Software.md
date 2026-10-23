@@ -22,21 +22,43 @@ Para garantizar la trazabilidad con `docs/plan-subsonic-festival.xlsx` y la part
 Cada elemento fue documentado incluyendo su código único, descripción en formato de historia de usuario, criterios de aceptación, etiquetas (`Must`/`Should`/`Could` y tipo), estimación en horas y enlaces de bloqueo (*is blocked by*) según el mapa de predecesores.
 
 ### 1.3. Análisis de la Asignación de Tareas y Carga mediante Informes de Jira
+
 Una vez volcada la planificación completa (228 h-p de desarrollo distribuidas en 6 iteraciones y 48 h de ceremonias de gestión Scrum), se analizó la distribución del trabajo por sprint y por integrante a través de las vistas de resumen e informes de Jira:
 
 * **Distribución por Iteración (Sprints) y Release:**
-  * **Release 1 (`v1.0` — 72 h-p | 2.130,00 €):** **IT-001** con 40 h-p (`US-001`, `US-002`, `US-004` desglosadas en 10 subtareas `TK`) e **IT-002** con 32 h-p (`US-006`, `US-008`).
-  * **Release 2 (`v2.0` — 76 h-p | 2.280,00 €):** **IT-003** con 34 h-p (`US-009`, `US-014`) e **IT-004** con 42 h-p (`US-010`, `US-011`, `US-013`, `US-003`).
-  * **Release 3 (`v3.0` — 80 h-p | 2.400,00 €):** **IT-005** con 40 h-p (`US-016`, `US-017`, `US-005`) e **IT-006** con 40 h-p (`US-007`, `US-015`, `US-012`).
+  * **Release 1 (v1.0 — 72 h-p | 2.130,00 €):** IT-001 con 40 h-p (US-001, US-002, US-004 desglosadas en 10 subtareas TK) e IT-002 con 32 h-p (US-006, US-008).
+  * **Release 2 (v2.0 — 76 h-p | 2.280,00 €):** IT-003 con 34 h-p (US-009, US-014) e IT-004 con 42 h-p (US-010, US-011, US-013, US-003).
+  * **Release 3 (v3.0 — 80 h-p | 2.400,00 €):** IT-005 con 40 h-p (US-016, US-017, US-005) e IT-006 con 40 h-p (US-007, US-015, US-012).
+
+---
+
+<img width="1753" height="691" alt="image" src="https://github.com/user-attachments/assets/d475ef17-827c-4166-b688-f618acf8c177" />
+
+> *Figura 13.1: Vista del Cronograma (Roadmap) de Jira mostrando la alineación de las 5 Épicas y las Historias de Usuario a lo largo de los 6 Sprints del proyecto GA05-GPS26.*
+
+---
+
+<img width="1807" height="603" alt="image" src="https://github.com/user-attachments/assets/d4a5155e-41bf-4e3f-aa16-ff2e7fe710c7" />
+
+> *Figura 13.2: Estructura del Backlog global en Jira con la distribución de las 17 Historias de Usuario y 10 Subtareas Técnicas en las iteraciones IT-001 a IT-006.*
+
+---
 
 * **Distribución Acumulada por Integrante (Desarrollo vs. Capacidad Total de 6 Semanas):**
-  * **Justo Cilleros (Developer):** 95 h asignadas sobre 97,5 h de capacidad disponible (97,4% de ocupación técnica). En el Sprint 1 asume 16 h (`TK-001-1`, `TK-002-2`, `TK-004-2`) frente a su límite semanal de 16,25 h.
-  * **Manuel Carvajal (DevOps/QA):** 63 h asignadas sobre 67,5 h disponibles (93,3% de ocupación). En el Sprint 1 asume 11 h (`TK-001-3`, `TK-002-3`, `TK-004-3`) frente a su límite de 11,25 h.
-  * **Álvaro Martín (Tech Lead):** 56 h asignadas sobre 60 h disponibles (93,3% de ocupación). En el Sprint 1 asume 7 h (`TK-001-2`, `TK-002-1`) frente a su límite de 10 h.
-  * **Javier García (Product Owner):** 11 h en tareas de configuración y analítica (`TK-004-1`, `US-015`) más 12 h en revisiones de Sprint (*Sprint Review*), sumando 23 h sobre 30 h disponibles.
-  * **Jaime Arias (Scrum Master):** 3 h en documentación (`TK-004-4`) más 36 h en facilitación de *Sprint Planning* y *Retrospectives*, adaptadas a su rol de gestión del proceso.
+  * **Justo Cilleros (Developer):** 95 h asignadas sobre 97,5 h de capacidad disponible (97,4% de ocupación técnica). En el Sprint 1 asume 16 h (TK-001-1, TK-002-2, TK-004-2) frente a su límite semanal de 16,25 h.
+  * **Manuel Carvajal (DevOps/QA):** 63 h asignadas sobre 67,5 h disponibles (93,3% de ocupación). En el Sprint 1 asume 11 h (TK-001-3, TK-002-3, TK-004-3) frente a su límite de 11,25 h.
+  * **Álvaro Martín (Tech Lead):** 56 h asignadas sobre 60 h disponibles (93,3% de ocupación). En el Sprint 1 asume 7 h (TK-001-2, TK-002-1) frente a su límite de 10 h.
+  * **Javier García (Product Owner):** 11 h en tareas de configuración y analítica (TK-004-1, US-015) más 12 h en revisiones de Sprint (Sprint Review), sumando 23 h sobre 30 h disponibles.
+  * **Jaime Arias (Scrum Master):** 3 h en documentación (TK-004-4) más 36 h en facilitación de Sprint Planning y Retrospectives, adaptadas a su rol de gestión del proceso.
 
-> *(capturas de pantalla del Cronograma de Jira, del Backlog con los 6 Sprints y de la sección Resumen / Informes de carga de trabajo por miembro).*
+---
+
+<img width="725" height="685" alt="image" src="https://github.com/user-attachments/assets/552549e0-11b8-42f2-9d6a-8622c9ea8afc" />
+
+> *Figura 13.3: Panel de Resumen de Jira mostrando el volumen total de actividades (32), el desglose por tipo/prioridad y el reparto porcentual de carga de trabajo por miembro.*
+
+---
+
 
 ### 1.4. Conclusiones
 1. **Control visual de dependencias:** El uso de enlaces de tipo *is blocked by* en Jira permite detectar inmediatamente cuellos de botella críticos en la iteración `IT-001`, donde `US-001` y `US-002` actúan como habilitadores arquitectónicos del resto del catálogo.
