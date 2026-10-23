@@ -1,4 +1,4 @@
-## 1.Gestión y Planificación del Proyecto en Jira Software
+## 1. Gestión y Planificación del Proyecto en Jira Software
 
 ### 1.1. Proceso de Configuración Seguido
 Para trasladar la planificación de **Subsonic Festival** a Jira Software, el equipo ha seguido el siguiente flujo de trabajo:
