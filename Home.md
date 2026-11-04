@@ -239,8 +239,6 @@ A continuación se incluyen las capturas de pantalla de la planificación valida
 <img width="1491" height="161" alt="Captura DePantalla_Subsonic_Festival-Recursos" src="https://github.com/user-attachments/assets/8b133e89-144c-4775-9840-b069c9f3fe5a" />
 
 ---
-### ➡️ Siguiente Paso
-👉 **[Continuar a la Sección 13: Gestión y Planificación del Proyecto en Jira Software ➔](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
 
 # Actas de Reuniones del Proyecto — Subsonic Festival (Web Solutions SL - GA05)
 
@@ -364,3 +362,6 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 - **Asistentes:** 100% del equipo.
 - **Desarrollo:** Revisión integral de los entregables: comprobación de enlaces públicos al proyecto de Jira (`GA05-GPS26`), verificación de la estructura del repositorio en GitHub (`proyecto-gps-26-27-ga05`), revisión de actas, informes de auditoría con agentes y archivos de planificación. Cierre formal de la documentación de la Práctica 2.
 - **Tareas Asignadas:** Marcar la tarea como entregada enviando los enlaces definitivos de Git y Jira (Responsable: Jaime Arias - Scrum Master).
+
+### ➡️ Siguiente Paso
+👉 **[Continuar a la Sección 13: Gestión y Planificación del Proyecto en Jira Software ➔](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
