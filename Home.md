@@ -240,7 +240,7 @@ A continuación se incluyen las capturas de pantalla de la planificación valida
 
 ---
 
-# Actas de Reuniones del Proyecto — Subsonic Festival (Web Solutions SL - GA05)
+## 13. Actas de Reuniones del Proyecto — Subsonic Festival (Web Solutions SL - GA05)
 
 Este documento recoge el registro cronológico oficial de las reuniones bisemanales de seguimiento, planificación, refinamiento técnico y retrospectiva celebradas por el equipo **GA05 (Web Solutions SL)** a lo largo de las **6 semanas** de duración del proyecto de desarrollo para la Práctica 1 y Práctica 2 de Gestión de Proyectos Software (GPS).
 
@@ -364,4 +364,4 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 - **Tareas Asignadas:** Marcar la tarea como entregada enviando los enlaces definitivos de Git y Jira (Responsable: Jaime Arias - Scrum Master).
 
 ### ➡️ Siguiente Paso
-👉 **[Continuar a la Sección 13: Gestión y Planificación del Proyecto en Jira Software ➔](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
+👉 **[Continuar a la Sección 14: Gestión y Planificación del Proyecto en Jira Software ➔](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
