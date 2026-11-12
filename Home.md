@@ -25,7 +25,7 @@
  
 ## 3. Equipo de Trabajo y Costes
  
-El desarrollo del proyecto se calculará para **6 semanas de ejecución real** (3 releases de 2 semanas).
+El desarrollo del proyecto se planifica para **6 semanas de ejecución real**, estructuradas en **3 Sprints** de 2 semanas cada uno, divididos a su vez en **2 iteraciones de 1 semana** por Sprint (lo que conforma un total de **6 iteraciones semanales**).
  
 | Rol | Miembro | Coste/Hora | Justificación del coste |
 |---|---|---|---|
@@ -52,63 +52,84 @@ El equipo ha establecido los siguientes acuerdos de convivencia y trabajo:
 - **Señales de Alerta (Bloqueos):** Si un integrante no avanza durante un periodo de 24 horas, debe notificar "alerta de bloqueo" por WhatsApp para iniciar una sesión rápida de resolución colaborativa con el Tech Lead y el SM.
 ---
  
-## 5. Metodología y Planificación de Capacidad
+## 5. Metodología y Planificación de Capacidad (Estimación Inicial)
  
-El equipo utilizará **Scrum** como marco de referencia, trabajando con **iteraciones (Sprints) de 1 semana** que comenzarán los miércoles.
+El equipo utilizará **Scrum** como marco de referencia, organizando el proyecto en **3 Sprints**, cada uno compuesto por **2 iteraciones de 1 semana** (totalizando **6 iteraciones semanales**, `IT-001` a `IT-006`).
  
-Para planificar la viabilidad, se ha calculado la capacidad real (Horas-Esfuerzo Disponible) partiendo de la disponibilidad diaria de cada integrante, descontando el tiempo de otros proyectos (entre 1h y 1.5h), tiempo personal e imprevistos (entre 0.25h y 0.75h) y actividades de gestión administrativa (entre 0.25h y 1.25h) asociadas a cada rol:
- 
-| Miembro (Rol) | Esfuerzo Diario (h) | Capacidad Sprint (1 sem) | Capacidad Total (6 sem) |
-|---|---|---|---|
-| Javier (PO) | 1h | 5h | 30h |
-| Jaime (SM) | 1h | 5h | 30h |
-| Álvaro (TL) | 2h | 10h | 60h |
-| Manuel (QA) | 2.25h | 11.25h | 67.5h |
-| Justo (Dev) | 3.25h | 16.25h | 97.5h |
-| **TOTAL EQUIPO** | **9.5h / día** | **47.5h / sprint** | **285 HORAS TOTALES** |
- 
-El coste económico total del proyecto se derivará de estas 285 horas productivas totales multiplicadas por las tarifas de cada rol, lo cual conformará la línea base económica en los siguientes hitos.
- 
----
- 
-## 6. Presupuesto Base del Proyecto
- 
-A partir de la capacidad total estimada (285 horas para las 6 semanas de ejecución real) y las tarifas asignadas a cada rol, el presupuesto base de ejecución para el desarrollo de **Subsonic Festival** es el siguiente:
- 
-| Rol | Miembro | Horas Totales | Tarifa | Coste Total |
+Para analizar la viabilidad inicial, se ha **estimado** la capacidad teórica máxima (Horas-Esfuerzo Disponible) partiendo de la disponibilidad diaria de cada integrante, descontando el tiempo de otros proyectos (entre 1h y 1,5h), tiempo personal e imprevistos (entre 0,25h y 0,75h) y actividades de gestión administrativa (entre 0,25h y 1,25h) asociadas a cada rol.
+
+Adicionalmente, **en el modelo de planificación operativo de ProjectLibre (`.pod`) se ha incluido explícitamente el tiempo correspondiente a las tareas de gestión y ceremonias Scrum** en las que participa todo el equipo de forma coordinada (Project Grooming, Sprint Grooming, Planning, Review y Retrospective), garantizando una trazabilidad total entre la carga teórica y el cronograma real (detallado en la Sección 12).
+
+#### A) Capacidad Estimada para Tareas Técnicas
+| Miembro (Rol) | Esfuerzo Diario Estimado (h) | Capacidad por Iteración (1 semana / 5 días) | Capacidad por Sprint (2 iteraciones) | Capacidad Total Estimada (6 iteraciones) |
 |---|---|---|---|---|
-| **Product Owner** | Javier García Espina | 30,0 h | 35 €/hora | 1.050,00 € |
-| **Scrum Master** | Jaime Arias Rodríguez | 30,0 h | 30 €/hora | 900,00 € |
-| **Tech Lead** | Álvaro Martín Rodríguez | 60,0 h | 35 €/hora | 2.100,00 € |
-| **DevOps / QA** | Manuel Carvajal Tarifa | 67,5 h | 30 €/hora | 2.025,00 € |
-| **Developer** | Justo Cilleros Rodríguez | 97,5 h | 25 €/hora | 2.437,50 € |
-| **TOTAL PROYECTO** | | **285,0 h** | | **8.512,50 €** |
+| Javier (PO) | 1,0 h | 5,0 horas / iteración | 10,0 horas / sprint | 30,0 horas |
+| Jaime (SM) | 1,0 h | 5,0 horas / iteración | 10,0 horas / sprint | 30,0 horas |
+| Álvaro (TL) | 2,0 h | 10,0 horas / iteración | 20,0 horas / sprint | 60,0 horas |
+| Manuel (QA) | 2,25 h | 11,25 horas / iteración | 22,5 horas / sprint | 67,5 horas |
+| Justo (Dev) | 3,25 h | 16,25 horas / iteración | 32,5 horas / sprint | 97,5 horas |
+| **TOTAL EQUIPO (Técnico Estimado)** | **9,5 h / día** | **47,5 h / iteración** | **95,0 h / sprint** | **285,0 HORAS ESTIMADAS** |
+
+#### B) Capacidad y Esfuerzo Estimado para Tareas de Gestión
+*Nota de estimación: Se estimaron inicialmente 12 horas por persona y Sprint dedicadas a tareas de gestión y ceremonias Scrum (6 horas por iteración, al haber 2 iteraciones por Sprint). Multiplicado por los 3 Sprints del proyecto, resulta en 36 horas de gestión estimadas por persona.*
+
+| Miembro (Rol) | Gestión Estimada por Iteración (6 h) | Gestión Estimada por Sprint (12 h) | Gestión Total Estimada (x 3 Sprints = 36 h) |
+|---|---|---|---|
+| Javier (PO) | 6,0 h / iteración | 12,0 h / sprint | 36,0 horas |
+| Jaime (SM) | 6,0 h / iteración | 12,0 h / sprint | 36,0 horas |
+| Álvaro (TL) | 6,0 h / iteración | 12,0 h / sprint | 36,0 horas |
+| Manuel (QA) | 6,0 h / iteración | 12,0 h / sprint | 36,0 horas |
+| Justo (Dev) | 6,0 h / iteración | 12,0 h / sprint | 36,0 horas |
+| **TOTAL EQUIPO (Gestión Estimada)** | **30,0 h / iteración** | **60,0 h / sprint** | **180,0 HORAS ESTIMADAS** |
+
+#### C) Capacidad Teórica Global Estimada (Técnica + Gestión)
+* **Capacidad Técnica Total Estimada:** 285,0 horas
+* **Capacidad de Gestión Total Estimada:** 180,0 horas
+* **CAPACIDAD TEÓRICA GLOBAL ESTIMADA DEL PROYECTO:** **465,0 HORAS TOTALES**
+ 
+El presupuesto base teórico derivado de esta capacidad máxima estimada se recoge en la Sección 6, mientras que el esfuerzo y coste reales consolidados tras la programación detallada de tareas en ProjectLibre (**358,0 horas totales / 11.045,00 €**) se especifican en la Sección 12.
  
 ---
+
+## 6. Presupuesto Base Estimado del Proyecto
  
-## 7. Catálogo y Especificación de Requisitos
+A partir de la **capacidad teórica máxima estimada** en la sección anterior (combinando las 285,0 horas técnicas estimadas y las 180,0 horas de gestión estimadas, sumando un techo teórico de **465,0 horas**) y las tarifas asignadas a cada rol, el presupuesto base máximo estimado para el desarrollo de **Subsonic Festival** es el siguiente:
  
-Durante la fase de especificación del proyecto, el equipo ha estructurado, priorizado y estimado el catálogo de requisitos, consolidando un total de **17 Historias de Usuario** agrupadas en **5 Épicas**.
+| Rol | Miembro | Horas Técnicas Estimadas (h) | Horas de Gestión Estimadas (h) | Horas Totales Estimadas | Tarifa | Coste Total Estimado |
+|---|---|---|---|---|---|---|
+| **Product Owner** | Javier García Espina | 30,0 h | 36,0 h | 66,0 h | 35 €/hora | 2.310,00 € |
+| **Scrum Master** | Jaime Arias Rodríguez | 30,0 h | 36,0 h | 66,0 h | 30 €/hora | 1.980,00 € |
+| **Tech Lead** | Álvaro Martín Rodríguez | 60,0 h | 36,0 h | 96,0 h | 35 €/hora | 3.360,00 € |
+| **DevOps / QA** | Manuel Carvajal Tarifa | 67,5 h | 36,0 h | 103,5 h | 30 €/hora | 3.105,00 € |
+| **Developer** | Justo Cilleros Rodríguez | 97,5 h | 36,0 h | 133,5 h | 25 €/hora | 3.337,50 € |
+| **TOTAL TEÓRICO ESTIMADO** | | **285,0 h** | **180,0 h** | **465,0 h** | | **14.092,50 €** |
+
+---
  
-### Resumen del Catálogo por Épica
+## 7. Catálogo y Especificación de Requisitos (Estimación Inicial)
  
-*   **`EP-001` — Autenticación y Gestión de Usuarios y Roles (5 US | 54 h-p):** Gestión de acceso con correo/contraseña, OAuth 2.0, roles diferenciados (Guest, Cliente, Organizador, Proveedor, Admin), recuperación de credenciales y edición de perfil.
-*   **`EP-002` — Catálogo, Búsqueda y Detalle de Eventos (2 US | 30 h-p):** Unificación de la búsqueda pública de festivales por filtros con la ficha de detalle (`US-006`), junto con la optimización de rendimiento de carga.
-*   **`EP-003` — Gestión de Eventos y Venta de Entradas (1 US | 18 h-p):** Publicación de festivales y tipologías de entradas por parte de los organizadores.
-*   **`EP-004` — Servicios y Gestión para Proveedores (5 US | 60 h-p):** Reserva de espacios en recintos, venta de merchandising, alertas de stock bajo, historial de participación y reportes de ventas.
-*   **`EP-005` — Administración, Analítica y Seguridad (4 US | 66 h-p):** Panel de supervisión global, dashboard analítico, protección contra inyecciones/rate-limiting y cifrado de datos sensibles.
-### Alineación de Capacidad y Esfuerzo
+Durante la fase de especificación del proyecto, el equipo ha estructurado, priorizado y **estimado inicialmente** el catálogo de requisitos, consolidando un total de **17 Historias de Usuario** agrupadas en **5 Épicas**.
  
-*   **Esfuerzo Total Planificado:** **228 horas-persona (h-p)** repartidas en los Sprints del proyecto.
-*   **Capacidad Total Disponible:** **285 horas-persona (h-p)** asociadas al equipo de 5 integrantes durante la ejecución del proyecto.
-*   **Margen de Contingencia:** Se dispone de una reserva de **57 h-p (20% del tiempo)** para gestionar imprevistos, pruebas de integración y refactorización técnica.
+### Resumen de la Estimación Inicial del Catálogo por Épica
+ 
+*   **`EP-001` — Autenticación y Gestión de Usuarios y Roles (5 US | 54 h-p estimadas):** Gestión de acceso con correo/contraseña, OAuth 2.0, roles diferenciados (Guest, Cliente, Organizador, Proveedor, Admin), recuperación de credenciales y edición de perfil.
+*   **`EP-002` — Catálogo, Búsqueda y Detalle de Eventos (2 US | 30 h-p estimadas):** Unificación de la búsqueda pública de festivales por filtros con la ficha de detalle (`US-006`), junto con la optimización de rendimiento de carga.
+*   **`EP-003` — Gestión de Eventos y Venta de Entradas (1 US | 18 h-p estimada):** Publicación de festivales y tipologías de entradas por parte de los organizadores.
+*   **`EP-004` — Servicios y Gestión para Proveedores (5 US | 60 h-p estimadas):** Reserva de espacios en recintos, venta de merchandising, alertas de stock bajo, historial de participación y reportes de ventas.
+*   **`EP-005` — Administración, Analítica y Seguridad (4 US | 66 h-p estimadas):** Panel de supervisión global, dashboard analítico, protección contra inyecciones/rate-limiting y cifrado de datos sensibles.
+
+### Alineación Inicial de Capacidad y Esfuerzo Técnico
+ 
+*   **Esfuerzo Técnico Total Estimado (Catálogo):** **228 horas-persona (h-p)** repartidas a lo largo de las 6 iteraciones del proyecto (ajustadas posteriormente a **198,0 h-p** técnicas reales en la planificación operativa de ProjectLibre).
+*   **Capacidad Técnica Total Estimada Disponible:** **285 horas-persona (h-p)** asociadas al equipo de 5 integrantes durante las 6 semanas de ejecución.
+*   **Margen de Contingencia Inicial:** Se disponía de una reserva teórica de **57 h-p (20% del tiempo técnico)** para gestionar imprevistos, pruebas de integración y refactorización técnica.
 ---
  
 ## 8. Marcos de Calidad y Gobierno del Software
  
 Para garantizar entregas consistentes y alineadas con el *Team Charter*, se han formalizado e integrado en el repositorio los siguientes acuerdos de calidad:
  
-*   **Definition of Ready (DoR):** Filtro obligatorio que debe superar cualquier Historia de Usuario antes de entrar a un Sprint. Exige identificación única, formato normalizado, criterios de aceptación verificables, estimación en h-p, prioridad MoSCoW, RNF identificados y no superar el **límite de WIP (máximo 2 tareas por persona)**.
+*   **Definition of Ready (DoR):** Filtro obligatorio que debe superar cualquier Historia de Usuario antes de entrar en una iteración. Exige identificación única, formato normalizado, criterios de aceptación verificables, estimación en h-p, prioridad MoSCoW, RNF identificados y no superar el **límite de WIP (máximo 2 tareas por persona)**.
     📄 *Ubicación en repo:* [`docs/quality/definition-of-ready.md`](../docs/quality/definition-of-ready.md)
 *   **Definition of Done (DoD):** Criterios técnicos y de proceso para dar por finalizada una tarea. Exige código limpio, cumplimiento del 100% de los criterios de aceptación, ausencia de datos sensibles expuestos, apertura de Pull Request en GitHub, **revisión por pares (*Peer Review*)** y **aprobación explícita (*Approve*)** del Tech Lead (Álvaro) o DevOps/QA (Manuel) antes del *merge* a `main`.
     📄 *Ubicación en repo:* [`docs/quality/definition-of-done.md`](../docs/quality/definition-of-done.md)
@@ -122,33 +143,34 @@ Toda la documentación técnica y archivos de planificación del proyecto se enc
 proyecto-gps-26-27-ga05/
 ├── .specify/
 │   └── memory/
-│       └── constitution.md             # Reglas del proyecto y gobierno
+│       └── constitution.md                             # Reglas del proyecto y gobierno
 ├── docs/
 │   ├── organization/
-│   │   ├── Planificacion_Subsonic_Festival.xlsx  # Hoja maestra de planificación
-│   │   ├── Planificacion_Sprints.pod             # Diagrama de Gantt por Iteraciones
-│   │   └── Planificacion_Epicas.pod              # Diagrama de Gantt por Épicas
+│   │   ├── Planificacion_Subsonic_Festival.xlsx        # Hoja maestra de planificación
+│   │   ├── Subsonic_Festival-Planificacion_Sprints.pod # Diagrama de Gantt por Sprints e Iteraciones
+│   │   ├── Subsonic_Festival-Planificacion_Sprints.xml # Código .xml de la planificación por Sprints
+│   │   ├── Subsonic_Festival-Planificacion_Epicas.pod  # Diagrama de Gantt por Épicas
+│   │   └── Subsonic_Festival-Planificacion_Epicas.xml  # Código .xml de la planificación por Épicas
 │   └── quality/
-│       ├── definition-of-ready.md      # Criterios de entrada a desarrollo
-│       └── definition-of-done.md       # Criterios de aceptación y merge
+│       ├── definition-of-ready.md                      # Criterios de entrada a desarrollo
+│       └── definition-of-done.md                       # Criterios de aceptación y merge
 └── specs/
     └── product/
-        ├── mission.md                  # Misión, problema y propuesta de valor
-        ├── goals.md                    # Objetivos, métricas, alcance y límites
+        ├── mission.md                                  # Misión, problema y propuesta de valor
+        ├── goals.md                                    # Objetivos, métricas, alcance y límites
         ├── EP-001-autenticacion-y-roles/
-        │   └── spec.md                 # Historias US-001 a US-005
+        │   └── spec.md                                 # Historias US-001 a US-005
         ├── EP-002-catalogo-y-busqueda/
-        │   └── spec.md                 # Historias US-006 y US-007
+        │   └── spec.md                                 # Historias US-006 y US-007
         ├── EP-003-gestion-eventos-entradas/
-        │   └── spec.md                 # Historia US-008
+        │   └── spec.md                                 # Historia US-008
         ├── EP-004-servicios-proveedores/
-        │   └── spec.md                 # Historias US-009 a US-013
+        │   └── spec.md                                 # Historias US-009 a US-013
         └── EP-005-administracion-y-seguridad/
-            └── spec.md                 # Historias US-014 a US-017
- ```
-
+            └── spec.md                                 # Historias US-014 a US-017
+```
 ---
- 
+
 ## 10. Auditoría de Requisitos y Trazabilidad de IA
  
 De acuerdo con las normativas del proyecto, el catálogo inicial de requisitos fue sometido a una revisión crítica utilizando agentes especializados de IA (`requirements-reviewer.agent.md`).
@@ -166,68 +188,77 @@ El equipo ha analizado el informe de evaluación (versión `v01`) generado por e
 | **requirements-reviewer (F07)** | US-006, US-008, US-009, US-018 | Dividir las historias para cumplir con una mejor granularidad (heurística INVEST). | En lugar de crear más documentos `.md`, se granulará el trabajo dividiendo estas historias en tareas más pequeñas directamente en el Excel de planificación. | **Aceptada con cambios** |
 | **requirements-reviewer (F08)** | US-006, US-012, US-018 | Confirmar el uso de integraciones externas supuestas (Redis, CDN, SMTP, TLS). | Se especificará en las restricciones de las historias si estos servicios son dependencias reales o simulaciones. | **Aceptada con cambios** |
 
+---
+
 ## 11. Auditoría de la Planificación Inicial
 
-Tras la revisión del catálogo de requisitos, la propuesta de planificación del equipo (incluyendo la capacidad efectiva, la estimación de esfuerzo en horas-persona y la asignación a las distintas iteraciones) fue sometida a una segunda evaluación automatizada mediante el agente `initial-planning-reviewer.agent.md`.
+Tras la revisión del catálogo de requisitos, la propuesta inicial de planificación del equipo (incluyendo la capacidad efectiva, la estimación de esfuerzo en horas-persona y la asignación a las distintas iteraciones) fue sometida a una segunda evaluación automatizada mediante el agente `initial-planning-reviewer.agent.md`.
 
-Al igual que en la fase anterior, el equipo ha analizado detenidamente el informe de revisión (versión `v01`) generado por este agente. A continuación, se detallan las decisiones adoptadas frente a las sobrecargas de capacidad y las discrepancias detectadas, reafirmando que la estructuración definitiva de los Sprints y la viabilidad del proyecto son responsabilidad exclusiva del equipo humano:
+Al igual que en la fase anterior, el equipo ha analizado detenidamente el informe de revisión (versión `v01`) generado por este agente. A continuación, se detallan las decisiones adoptadas frente a las sobrecargas de capacidad y las discrepancias detectadas, reafirmando que la estructuración definitiva de los Sprints e iteraciones y la viabilidad del proyecto son responsabilidad exclusiva del equipo humano:
 
 | Agente e ID | Entrada (Snapshot) | Propuesta / Riesgo Detectado | Justificación de la IA y del Equipo | Decisión del Equipo |
 | :--- | :--- | :--- | :--- | :--- |
-| **initial-planning-reviewer (P01)** | Excel Planificación (US-001 a US-017) y Capacidad | Reevaluar la asignación de historias en la iteración IT-001 e IT-002. | Existe una sobrecarga crítica. IT-001 suma 122 h-p y IT-002 suma 66 h-p, superando con creces la capacidad efectiva máxima del equipo (47,5 h-p por Sprint). | **Aceptada** (Se redistribuirán las historias hacia los Sprints posteriores para aplanar la curva de esfuerzo). |
-| **initial-planning-reviewer (P02)** | Excel Planificación y `goals.md` | Aclarar la duración del horizonte del proyecto y el número de Sprints. | Se declaran 6 semanas (285 horas totales), pero el catálogo solo asigna tareas a 3 iteraciones (IT-001, IT-002 e IT-003), lo que descuadra el total. | **Aceptada con cambios** (Se ajustará el Excel para reflejar la distribución en los 6 Sprints o adaptar la duración de cada iteración). |
-| **initial-planning-reviewer (P03)** | Excel Planificación y archivos `spec.md` | Unificar y corregir las estimaciones y dependencias de US-008, US-009 y US-012. | Los datos de esfuerzo e iteraciones reflejados en el Excel de planificación no coinciden con los documentados previamente en sus respectivos archivos de especificación. | **Aceptada** (Se actualizarán los archivos de especificación para que coincidan exactamente con la fuente principal del Excel). |
+| **initial-planning-reviewer (P01)** | Excel Planificación (US-001 a US-017) y Capacidad | Reevaluar la asignación de historias en la iteración IT-001 e IT-002. | Existe una sobrecarga crítica. IT-001 suma 122 h-p y IT-002 suma 66 h-p, superando con creces la capacidad técnica semanal del equipo (47,5 h-p por iteración). | **Aceptada** (Se redistribuirán las historias hacia las iteraciones posteriores para aplanar la curva de esfuerzo). |
+| **initial-planning-reviewer (P02)** | Excel Planificación y `goals.md` | Aclarar la duración del horizonte del proyecto y el número de Sprints/Iteraciones. | Se declaran 6 semanas (285 horas técnicas estimadas), pero el catálogo inicial solo asignaba tareas a 3 bloques, lo que descuadraba el total. | **Aceptada con cambios** (Se ajusta la planificación a **3 Sprints de 2 semanas**, divididos en **6 iteraciones semanales**, `IT-001` a `IT-006`). |
+| **initial-planning-reviewer (P03)** | Excel Planificación y archivos `spec.md` | Unificar y corregir las estimaciones y dependencias de US-008, US-009 y US-012. | Los datos de esfuerzo e iteraciones reflejados en el Excel de planificación no coinciden con los documentados previamente en sus respectivos archivos de especificación. | **Aceptada** (Se actualizarán los archivos de especificación para que coincidan exactamente con la fuente principal del Excel y ProjectLibre). |
 
 ---
 
 ## 12. Planificación Operativa del Proyecto (Hito 4 - ProjectLibre)
 
-Para materializar la ejecución del proyecto **Subsonic Festival**, el equipo ha formalizado la programación de actividades en la herramienta **ProjectLibre**, produciendo dos modelos de visualización complementarios e integrando la asignación de recursos y costes reales.
+Para materializar la ejecución del proyecto **Subsonic Festival**, el equipo ha formalizado la programación detallada de actividades en la herramienta **ProjectLibre**, produciendo dos modelos de visualización complementarios e integrando la asignación real de recursos, ceremonias de gestión y costes.
 
 ### 12.1 Entregables de Planificación
-Toda la planificación oficial del Hito 4 se encuentra publicada en el repositorio local bajo la ruta `docs/`:
-1. **`Planificacion_Subsonic_Festival.xlsx`:** Hoja de cálculo maestra que contiene el catálogo de requisitos, la descomposición de Historias de Usuario en Tareas (`TK`), la asignación de roles y la matriz de capacidad.
-2. **`Subsonic_Festival-Planificacion_Sprints.pod`:** Archivo oficial de ProjectLibre estructurado temporalmente en **6 Iteraciones (Sprints `IT-001` a `IT-006`)** de 1 semana de duración.
-3. **`Subsonic_Festival-Planificacion_Epicas.pod`:** Archivo oficial de ProjectLibre estructurado funcionalmente por **Épicas (`EP-001` a `EP-005`)** junto con un bloque de **Management**.
+Toda la planificación oficial del Hito 4 se encuentra publicada en el repositorio bajo la ruta `docs/organization/`:
+1. **`Planificacion_Subsonic_Festival.xlsx`:** Hoja de cálculo maestra que contiene el catálogo de requisitos, la descomposición de las 17 Historias de Usuario en 37 Tareas técnicas (`TK`), las 25 actividades de gestión (`MGT`), los predecesores, la asignación de roles y la matriz de recursos.
+2. **`Subsonic_Festival-Planificacion_Sprints.pod`:** Archivo oficial de ProjectLibre estructurado temporalmente en **3 Sprints**, divididos cada uno en **2 iteraciones de 1 semana** (**6 iteraciones en total: `IT-001` a `IT-006`**).
+3. **`Subsonic_Festival-Planificacion_Epicas.pod`:** Archivo oficial de ProjectLibre estructurado funcionalmente por **Épicas (`EP-001` a `EP-005`)** junto con un bloque transversal de **Management**.
 
-### 12.2 Consolidación de la Línea Base de Tiempo y Costes
-Mientras que las Secciones 5 y 6 aprueban la **Capacidad Teórica Máxima y Presupuesto Base de Ejecución** (**285,0 horas / 8.512,50 €**), la programación detallada de tareas operativas en ProjectLibre consolida las actividades concretas asignadas al equipo:
-- **Esfuerzo Programado en Cronograma:** **276 horas** (228 h-p de desarrollo técnico + 48 h-p de ceremonias de gestión Scrum).
-- **Coste Programado en Cronograma:** **8.200,00 €**.
-- **Reserva de Contingencia Económica Disponible:** **9,0 horas / 312,50 €** no asignadas a tareas fijas, manteniendo el colchón financiero dentro de la envolvente presupuestaria aprobada.
-- **Calendario Real de Ejecución:** Inicio el **14 de octubre de 2026** a las 8:00 h y finalización el **3 de noviembre de 2026** a las 13:00 h (**14,5 días laborables** de trabajo continuo).
-- **Ausencia de Sobreasignación:** Todos los miembros del equipo disponen de asignaciones dentro de sus umbrales de trabajo diario.
+### 12.2 Consolidación de la Línea Base Real de Tiempo y Costes
+Frente a la **Capacidad Teórica Máxima Estimada** en las Secciones 5 y 6 (**465,0 horas / 14.092,50 €**), la programación definitiva de tareas operativas obtenida en **ProjectLibre** consolida un total de **358,0 horas** repartidas en **62 tareas ejecutables** (37 tareas técnicas + 25 ceremonias de gestión Scrum):
+- **Esfuerzo Total Real del Proyecto (ProjectLibre):** **358,0 horas-persona (h-p)**, desglosadas en:
+  - **Desarrollo Técnico (17 Historias / 37 Tareas `TK`):** **198,0 h-p** (**6.085,00 €**).
+  - **Gestión y Ceremonias Scrum (25 Actividades `MGT`):** **160,0 h-p** (**4.960,00 €**), correspondientes a *Project Grooming* inicial (10 h-p) más las 4 ceremonias de cada una de las 6 iteraciones (*Sprint Grooming* 10 h-p, *Sprint Planning* 5 h-p, *Sprint Review* 5 h-p y *Sprint Retrospective* 5 h-p = 25 h-p × 6 iteraciones = 150 h-p) con participación conjunta de los 5 miembros del equipo.
+- **Coste Base Total Programado en ProjectLibre:** **11.045,00 €** *(si se aplica adicionalmente la reserva de riesgos del 15% contemplada en la hoja maestra Excel —`1.656,75 €`—, el presupuesto con contingencia asciende a `12.701,75 €`)*.
+- **Margen respecto a la Estimación Teórica Máxima:** **107,0 horas / 3.047,50 €** por debajo del techo teórico estimado de 465,0 h / 14.092,50 €.
+- **Calendario Real de Ejecución:** Inicio el **12 de octubre de 2026** a las **09:00 h** y finalización el **20 de noviembre de 2026** a las **12:45 h**, cubriendo exactamente las **6 semanas** planificadas.
 
-### 12.3 Planificación por Iteraciones (Vista Sprints)
-El modelo estructurado por Sprints organiza el trabajo en 52 filas jerárquicas garantizando que cada iteración cuenta con sus ceremonias de *Sprint Planning & Grooming* (4 h), *Sprint Review* (2 h) y *Sprint Retrospective* (2 h):
+### 12.3 Planificación por Sprints e Iteraciones (Vista Sprints)
+El modelo estructurado por Sprints organiza el trabajo en **89 filas jerárquicas**, agrupando las **6 iteraciones semanales** dentro de **3 Sprints de 2 semanas**:
 
-| Sprint / Iteración | Esfuerzo (h) | Presupuesto (€) | Historias / Tareas Desarrolladas | Fechas de Ejecución |
-| :--- | :---: | :---: | :--- | :---: |
-| **IT-001: Autenticación y Usuarios** | 48 h | 1.420,00 € | US-001 (TK-001-1..3), US-002 (TK-002-1..3), US-004 (TK-004-1..4) | 14/10/26 – 19/10/26 |
-| **IT-002: Descubrimiento y Publicación** | 40 h | 1.165,00 € | US-006 (Catálogo/Búsqueda), US-008 (Publicación Eventos) | 19/10/26 – 21/10/26 |
-| **IT-003: Recintos y Administración** | 42 h | 1.225,00 € | US-009 (Reserva Recintos), US-014 (Gestión Global Admin) | 21/10/26 – 23/10/26 |
-| **IT-004: Merchandising y Perfil** | 50 h | 1.420,00 € | US-010 (Venta Merch), US-011 (Alertas Stock), US-013 (Ventas), US-003 (Perfil) | 23/10/26 – 28/10/26 |
-| **IT-005: Ciberseguridad y Cuenta** | 48 h | 1.480,00 € | US-016 (Inyecciones/Rate-limit), US-017 (Encriptación), US-005 (Reset Password) | 28/10/26 – 30/10/26 |
-| **IT-006: Rendimiento y Analítica** | 48 h | 1.490,00 € | US-007 (Carga Veloz), US-015 (Dashboard Analítico), US-012 (Historial Festivales) | 30/10/26 – 03/11/26 |
-| **TOTAL CRONOGRAMA** | **276 h** | **8.200,00 €** | **17 Historias / 24 Tareas + 18 Ceremonias Scrum** | **14/10/26 – 03/11/26** |
+| Sprint / Iteración | Esfuerzo Técnico (h) | Esfuerzo Gestión (h) | Esfuerzo Total (h) | Presupuesto (€) | Historias / Actividades Desarrolladas | Fechas de Ejecución |
+| :--- | :---: | :---: | :---: | :---: | :--- | :---: |
+| **Preparación: Project Grooming** | — | 10,0 h | **10,0 h** | **310,00 €** | `MGT. Project grooming` inicial (equipo completo) | 12/10/26 (09:00–11:00) |
+| **SPRINT 1 (Iteraciones 1 y 2)** | **56,0 h** | **50,0 h** | **106,0 h** | **3.235,00 €** | **Bloque Core y Autenticación (2 semanas)** | **12/10/26 – 27/10/26** |
+| ↳ **IT-001: Configuración inicial y Arquitectura base** | 21,0 h | 25,0 h | 46,0 h | 1.385,00 € | `US-001` (TK-001-1..3), `US-002` (TK-002-1..3) + 4 MGT | 12/10/26 – 19/10/26 |
+| ↳ **IT-002: Desarrollo de funcionalidades Core** | 35,0 h | 25,0 h | 60,0 h | 1.850,00 € | `US-004` (TK-004-1..4), `US-006` (TK-006-1..2), `US-008` (TK-008-1..2) + 4 MGT | 19/10/26 – 27/10/26 |
+| **SPRINT 2 (Iteraciones 3 y 4)** | **70,0 h** | **50,0 h** | **120,0 h** | **3.725,00 €** | **Bloque MVP, Proveedores y UX (2 semanas)** | **27/10/26 – 09/11/26** |
+| ↳ **IT-003: Integración y Producto Mínimo Viable (MVP)** | 30,0 h | 25,0 h | 55,0 h | 1.755,00 € | `US-009` (TK-009-1..2), `US-014` (TK-014-1..2) + 4 MGT | 27/10/26 – 02/11/26 |
+| ↳ **IT-004: Expansión de características y UX** | 40,0 h | 25,0 h | 65,0 h | 1.970,00 € | `US-003`, `US-010`, `US-011`, `US-013` + 4 MGT | 02/11/26 – 09/11/26 |
+| **SPRINT 3 (Iteraciones 5 y 6)** | **72,0 h** | **50,0 h** | **122,0 h** | **3.775,00 €** | **Bloque Seguridad, QA y Release (2 semanas)** | **09/11/26 – 20/11/26** |
+| ↳ **IT-005: Pruebas integrales y Aseguramiento de Calidad (QA)** | 34,0 h | 25,0 h | 59,0 h | 1.825,00 € | `US-005` (TK-005-1..2), `US-016` (TK-016-1..2), `US-017` (TK-017-1..2) + 4 MGT | 09/11/26 – 16/11/26 |
+| ↳ **IT-006: Estabilización, Documentación y Release** | 38,0 h | 25,0 h | 63,0 h | 1.950,00 € | `US-007` (TK-007-1..2), `US-012` (TK-012-1..2), `US-015` (TK-015-1..2) + 4 MGT | 16/11/26 – 20/11/26 |
+| **TOTAL PROYECTO (PROJECTLIBRE)** | **198,0 h** | **160,0 h** | **358,0 h** | **11.045,00 €** | **17 Historias (37 Tareas TK) + 25 Actividades MGT** | **12/10/26 – 20/11/26** |
+
+*(Nota: En todas las iteraciones el esfuerzo técnico semanal del equipo se mantiene por debajo del techo técnico estimado de 47,5 h-p/semana: 21 h, 35 h, 30 h, 40 h, 34 h y 38 h respectivamente).*
 
 ### 12.4 Planificación por Épicas Funcionales (Vista Épicas)
-El segundo modelo reorganiza las Historias de Usuario bajo sus correspondientes Épicas de negocio, extrayendo las tareas de gestión Scrum hacia un bloque general de `Management`:
+El segundo modelo reorganiza las **17 Historias de Usuario** bajo sus **5 Épicas** de negocio en **93 filas jerárquicas**, agrupando las **25 tareas de gestión Scrum** en un bloque transversal de `Management`:
 
 | Épica / Bloque Funcional | Esfuerzo (h) | Presupuesto (€) | Alcance de Requisitos |
 | :--- | :---: | :---: | :--- |
-| **Management: Gestión y Scrum** | 48 h | 1.500,00 € | Reuniones de Planning, Review y Retrospective de los 6 Sprints |
-| **EP-001: Autenticación y Usuarios** | 54 h | 1.540,00 € | US-001, US-002, US-004, US-003, US-005 |
-| **EP-002: Descubrimiento y Catálogo** | 30 h | 940,00 € | US-006, US-007 |
-| **EP-003: Eventos y Entradas** | 18 h | 495,00 € | US-008 |
-| **EP-004: Servicios para Proveedores** | 60 h | 1.740,00 € | US-009, US-010, US-011, US-012, US-013 |
-| **EP-005: Administración y Seguridad** | 66 h | 1.985,00 € | US-014, US-015, US-016, US-017 |
-| **TOTAL CRONOGRAMA** | **276 h** | **8.200,00 €** | **5 Épicas + Bloque de Gestión de Proyecto** |
+| **Management: Gestión y Ceremonias Scrum** | **160,0 h** | **4.960,00 €** | Project Grooming + Grooming, Planning, Review y Retrospective de las 6 iteraciones (25 tareas MGT) |
+| **EP-001: Gestión de Usuarios y Seguridad** | **47,0 h** | **1.395,00 €** | `US-001`, `US-002`, `US-004`, `US-003`, `US-005` |
+| **EP-002: Catálogo y Búsqueda de Festivales** | **27,0 h** | **825,00 €** | `US-006`, `US-007` |
+| **EP-003: Publicación y Gestión de Eventos** | **8,0 h** | **240,00 €** | `US-008` |
+| **EP-004: Proveedores, Recintos y Ventas** | **60,0 h** | **1.855,00 €** | `US-009`, `US-010`, `US-011`, `US-013`, `US-012` |
+| **EP-005: Administración, Seguridad y Métricas** | **56,0 h** | **1.770,00 €** | `US-014`, `US-016`, `US-017`, `US-015` |
+| **TOTAL PROYECTO (PROJECTLIBRE)** | **358,0 h** | **11.045,00 €** | **5 Épicas + Bloque de Gestión de Proyecto (358,0 h totales)** |
 
-### 12.5 Trazabilidad Visual y Diagramas de Gantt
+### 12.5 Trazabilidad Visual, Diagramas de Gantt y Recursos
 A continuación se incluyen las capturas de pantalla de la planificación validada extraídas directamente de ProjectLibre:
 
-#### Diagrama de Gantt por Sprints (`Subsonic_Festival-Planificacion_Sprints.pod`)
+#### Diagrama de Gantt por Sprints e Iteraciones (`Subsonic_Festival-Planificacion_Sprints.pod`)
 <img width="1310" height="900" alt="CapturaDePantalla_Subsonic_Festival-Planificacion_Sprints" src="https://github.com/user-attachments/assets/34ca0999-b90d-4a94-81b7-1dfa4f711e5b" />
 
 
@@ -235,8 +266,41 @@ A continuación se incluyen las capturas de pantalla de la planificación valida
 <img width="1252" height="901" alt="CapturaDePantalla_Subsonic_Festival-Planificacion_Epicas" src="https://github.com/user-attachments/assets/add16559-4f76-44c9-a04b-0ac2e8596144" />
 
 
-#### Asignación de Recursos y Ausencia de Sobreasignación
-<img width="1491" height="161" alt="Captura DePantalla_Subsonic_Festival-Recursos" src="https://github.com/user-attachments/assets/8b133e89-144c-4775-9840-b069c9f3fe5a" />
+#### Asignación de Recursos
+<img width="1852" height="172" alt="Captura de pantalla 2026-11-12 184236" src="https://github.com/user-attachments/assets/692ef5a6-a9e3-49c9-a994-2acc5d5ef3fd" />
+
+
+#### Resumen de Carga Total (358,0 h)
+| Miembro del Equipo | Rol | Tarifa (€/h) | Esfuerzo Técnico (h) | Esfuerzo Gestión (h) | Esfuerzo Total (h) | Coste Técnico (€) | Coste Gestión (€) | Coste Total (€) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Javier García Espina** | Product Owner | 35,00 € | 34,0 h | 32,0 h | **66,0 h** | 1.190,00 € | 1.120,00 € | **2.310,00 €** |
+| **Álvaro Martín Rodríguez** | Tech Lead | 35,00 € | 42,0 h | 32,0 h | **74,0 h** | 1.470,00 € | 1.120,00 € | **2.590,00 €** |
+| **Jaime Arias Rodríguez** | Scrum Master | 30,00 € | 31,0 h | 32,0 h | **63,0 h** | 930,00 € | 960,00 € | **1.890,00 €** |
+| **Manuel Carvajal Tarifa** | DevOps / QA | 30,00 € | 44,0 h | 32,0 h | **76,0 h** | 1.320,00 € | 960,00 € | **2.280,00 €** |
+| **Justo Cilleros Rodríguez** | Developer | 25,00 € | 47,0 h | 32,0 h | **79,0 h** | 1.175,00 € | 800,00 € | **1.975,00 €** |
+| **TOTAL EQUIPO** | **5 Miembros** | **155,00 €/h (conjunta)** | **198,0 h** | **160,0 h** | **358,0 h** | **6.085,00 €** | **4.960,00 €** | **11.045,00 €** |
+
+### 12.6 Carga de Trabajo Individual por Miembro del Equipo (Planificación por Sprints)
+A continuación se muestra el desglose visual de la **carga de trabajo y uso de recursos** de cada integrante del equipo, donde se aprecia la distribución semanal real a lo largo de los **3 Sprints (6 iteraciones)**:
+
+#### Carga de Trabajo — Javier García Espina (Product Owner | 66,0 h totales: 34,0 h técnicas + 32,0 h gestión)
+<img width="1091" height="463" alt="Captura de pantalla 2026-11-12 195939" src="https://github.com/user-attachments/assets/68ef8de4-8579-47f7-b72f-b5c0342dbde9" />
+
+
+#### Carga de Trabajo — Álvaro Martín Rodríguez (Tech Lead | 74,0 h totales: 42,0 h técnicas + 32,0 h gestión)
+<img width="1092" height="465" alt="Captura de pantalla 2026-11-12 195946" src="https://github.com/user-attachments/assets/3da6dfed-6973-4fd5-89af-166f557da19f" />
+
+
+#### Carga de Trabajo — Jaime Arias Rodríguez (Scrum Master | 63,0 h totales: 31,0 h técnicas + 32,0 h gestión)
+<img width="1091" height="466" alt="Captura de pantalla 2026-11-12 195955" src="https://github.com/user-attachments/assets/aa12efa8-12ea-4493-bce3-7f679a385700" />
+
+
+#### Carga de Trabajo — Manuel Carvajal Tarifa (DevOps / QA | 76,0 h totales: 44,0 h técnicas + 32,0 h gestión)
+<img width="1092" height="468" alt="Captura de pantalla 2026-11-12 200000" src="https://github.com/user-attachments/assets/5a25d920-a571-4a79-a568-4541ab700c9e" />
+
+
+#### Carga de Trabajo — Justo Cilleros Rodríguez (Developer | 79,0 h totales: 47,0 h técnicas + 32,0 h gestión)
+<img width="1092" height="465" alt="Captura de pantalla 2026-11-12 200006" src="https://github.com/user-attachments/assets/e977ff9b-320b-4d06-998e-8feac4b57624" />
 
 ---
 
@@ -258,13 +322,13 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 | **Semana 1** | **ACTA-02** | 03/10/2026 | Sábado (10:00 – 12:00) | Estrategia de Producto (`constitution.md`, `mission.md`, `goals.md`) y Calidad (`DoR`/`DoD`). |
 | **Semana 2** | **ACTA-03** | 07/10/2026 | Miércoles (09:30 – 11:30) | Definición del *Product Backlog* (5 Épicas, 17 US) y Auditoría `requirements-report-v01.md`. |
 | **Semana 2** | **ACTA-04** | 09/10/2026 | Viernes (10:00 – 12:00) | Refinamiento de `spec.md` (`F01`–`F08`) y Auditoría `initial-planning-review-v01.md`. |
-| **Semana 3** | **ACTA-05** | 14/10/2026 | Miércoles (09:30 – 11:30) | Recheck `requirements-report-v02.md` y Replanificación equilibrada en 6 Sprints (`Excel`). |
+| **Semana 3** | **ACTA-05** | 14/10/2026 | Miércoles (09:30 – 11:30) | Recheck `requirements-report-v02.md` y Replanificación equilibrada en 3 Sprints / 6 Iteraciones (`Excel`). |
 | **Semana 3** | **ACTA-06** | 16/10/2026 | Viernes (10:00 – 12:00) | Cronogramas en ProjectLibre (`.pod`), Tareas `MGT` y Auditoría `planning-audit-v01.md`. |
 | **Semana 4** | **ACTA-07** | 21/10/2026 | Miércoles (09:30 – 11:30) | Inicio Práctica 2: Creación de Organización y Proyecto `GA05-GPS26` en Jira y Reparto. |
 | **Semana 4** | **ACTA-08** | 25/10/2026 | Domingo (10:00 – 12:00) | Volcado de Backlog en Jira, Enlaces de Precedencia, Ramas Git / *Smart Commits* e Informes. |
-| **Semana 5** | **ACTA-09** | 28/10/2026 | Miércoles (09:30 – 11:30) | Revisión de Feedback Docente (Entrega 1): Ajuste de Calendarios, Reuniones y Costes en `.pod`. |
+| **Semana 5** | **ACTA-09** | 28/10/2026 | Miércoles (09:30 – 11:30) | Revisión de Feedback Docente (Entrega 1): Ajuste de Calendarios, Ceremonias (`160 h`) y Costes en `.pod`. |
 | **Semana 5** | **ACTA-10** | 31/10/2026 | Sábado (10:00 – 12:00) | Revisión de Feedback Docente (Entrega 2): Subtareas en `IT-002`–`IT-006`, Etiquetas y `MGT` en Jira. |
-| **Semana 6** | **ACTA-11** | 04/11/2026 | Miércoles (09:30 – 11:30) | Consolidación de Gráficas de Carga, Informes de Jira y Cierre de Tareas de Cierre. |
+| **Semana 6** | **ACTA-11** | 04/11/2026 | Miércoles (09:30 – 11:30) | Consolidación de Gráficas de Carga, Informes de Jira y Cierre en **358,0 h / 11.045,00 €**. |
 | **Semana 6** | **ACTA-12** | 07/11/2026 | Sábado (10:00 – 12:00) | Auditoría Final del Repositorio, Validación de Enlaces de Wiki y Preparación de Entrega. |
 
 ---
@@ -274,7 +338,7 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 ### ACTA-01: Constitución de Web Solutions SL, Roles, Capacidad y Team Charter
 - **Fecha:** Miércoles, 30 de septiembre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
 - **Asistentes:** 100% del equipo (Javier García, Jaime Arias, Álvaro Martín, Manuel Carvajal, Justo Cilleros).
-- **Desarrollo:** Constitución formal del grupo `GA05` como **Web Solutions SL**. Asignación de tarifas ($35\text{ €/h}$ PO/TL, $30\text{ €/h}$ SM/QA, $25\text{ €/h}$ Dev). Se calcula una capacidad efectiva del equipo de **$47,5\text{ h-p/semana}$** (techo global de $285\text{ h-p}$ en 6 semanas). Se aprueba el *Team Charter* con comunicación vía Discord/WhatsApp y el establecimiento de dos reuniones semanales fijas.
+- **Desarrollo:** Constitución formal del grupo `GA05` como **Web Solutions SL**. Asignación de tarifas ($35\text{ €/h}$ PO/TL, $30\text{ €/h}$ SM/QA, $25\text{ €/h}$ Dev). Se estima una capacidad técnica efectiva del equipo de **$47,5\text{ h-p/semana}$** (techo técnico estimado de $285,0\text{ h-p}$ en 6 semanas, más $180,0\text{ h-p}$ estimadas de gestión = $465,0\text{ h-p}$ teóricas máximas). Se aprueba el *Team Charter* con comunicación vía Discord/WhatsApp y el establecimiento de dos reuniones semanales fijas.
 - **Tareas Asignadas:** Redactar perfil de empresa y roles en la Wiki (Responsable: Jaime Arias).
 
 ### ACTA-02: Estrategia de Producto, Constitución y Puertas de Calidad DoR/DoD
@@ -290,29 +354,29 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 ### ACTA-03: Definición del Product Backlog y Primera Auditoría de Requisitos `v01`
 - **Fecha:** Miércoles, 7 de octubre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Estructuración del *Product Backlog* en 5 Épicas (`EP-001` a `EP-005`) y 17 Historias de Usuario (`US-001` a `US-017`) con un esfuerzo de desarrollo de 228 h-p. Ejecución del agente `requirements-reviewer` que genera `docs/quality/requirements-report-v01.md` (`NEEDS_REFINEMENT`, con hallazgos `F01`–`F08`).
+- **Desarrollo:** Estructuración del *Product Backlog* en 5 Épicas (`EP-001` a `EP-005`) y 17 Historias de Usuario (`US-001` a `US-017`) con una estimación inicial de desarrollo de 228 h-p. Ejecución del agente `requirements-reviewer` que genera `docs/quality/requirements-report-v01.md` (`NEEDS_REFINEMENT`, con hallazgos `F01`–`F08`).
 - **Tareas Asignadas:** Aplicar mejoras en los archivos `spec.md` para mitigar las incidencias detectadas por la IA (Responsables: Álvaro Martín y Justo Cilleros).
 
 ### ACTA-04: Refinamiento de Especificaciones y Auditoría de Planificación `v01`
 - **Fecha:** Viernes, 9 de octubre de 2026 | **Horario:** 10:00 – 12:00 (2 h) | **Modalidad:** Online (Discord)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Análisis detallado del primer borrador de planificación y ejecución del agente `initial-planning-reviewer` (`docs/project/reviews/initial-planning/initial-planning-review-v01.md`). Se detecta una sobrecarga crítica en `IT-001` (122 h-p frente a las 47,5 h-p de capacidad semanal) y desfases de numeración de historias. Se acuerda migrar de 3 iteraciones a **6 Sprints semanales (`IT-001` a `IT-006`)**.
+- **Desarrollo:** Análisis detallado del primer borrador de planificación y ejecución del agente `initial-planning-reviewer` (`docs/project/reviews/initial-planning/initial-planning-review-v01.md`). Se detecta una sobrecarga crítica en `IT-001` (122 h-p frente a las 47,5 h-p de capacidad semanal) y desfases de numeración de historias. Se acuerda estructurar el proyecto en **3 Sprints de 2 semanas**, divididos cada uno en **2 iteraciones de 1 semana** (**6 iteraciones semanales en total: `IT-001` a `IT-006`**).
 - **Tareas Asignadas:** Reestructurar el Excel canónico de planificación y alinear los identificadores de los `spec.md` (Responsables: Javier García y Jaime Arias).
 
 ---
 
 ## SEMANA 3
 
-### ACTA-05: Recheck de Requisitos `v02` y Replanificación Equilibrada en 6 Sprints
+### ACTA-05: Recheck de Requisitos `v02` y Replanificación Equilibrada en 3 Sprints (6 Iteraciones)
 - **Fecha:** Miércoles, 14 de octubre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Ejecución del recheck de requisitos (`docs/quality/requirements-report-v02.md`), certificando la resolución de `F01` (revocación JWT) y mejoras parciales en rendimiento y seguridad. Aprobación definitiva de la distribución de trabajo en `docs/plan-subsonic-festival.xlsx` repartiendo las 17 historias de usuario de forma equilibrada en 6 Sprints para que ninguna iteración supere las 47,5 h-p.
+- **Desarrollo:** Ejecución del recheck de requisitos (`docs/quality/requirements-report-v02.md`), certificando la resolución de `F01` (revocación JWT) y mejoras parciales en rendimiento y seguridad. Aprobación definitiva de la distribución de trabajo en `docs/organization/Planificacion_Subsonic_Festival.xlsx` repartiendo las 17 historias de usuario de forma equilibrada en **3 Sprints (6 iteraciones semanales)** para que ninguna iteración supere el techo técnico de 47,5 h-p.
 - **Tareas Asignadas:** Consolidar el libro Excel en la rama principal del repositorio (Responsable: Javier García).
 
 ### ACTA-06: Cronogramas en ProjectLibre, Tareas de Gestión `MGT` y Auditoría de Planificación
 - **Fecha:** Viernes, 16 de octubre de 2026 | **Horario:** 10:00 – 12:00 (2 h) | **Modalidad:** Online (Discord)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Creación y exportación de los ficheros de ProjectLibre (`Subsonic_Festival-Planificacion_Sprints.pod` y `Epicas.pod`). Incorporación de las **48 h de gestión Scrum (`MGT`)** distribuidas en los 6 Sprints (4 h de *Planning & Grooming* y 2 h de *Retrospective* facilitadas por Jaime Arias, más 2 h de *Sprint Review* lideradas por Javier García). Ejecución del agente `planning-auditor` (`docs/quality/planning-audit-v01.md`).
+- **Desarrollo:** Creación y exportación de los ficheros de ProjectLibre (`Subsonic_Festival-Planificacion_Sprints.pod` y `Subsonic_Festival-Planificacion_Epicas.pod`). Incorporación inicial de las tareas de gestión Scrum (`MGT`) en los 3 Sprints (6 iteraciones) y ejecución del agente `planning-auditor` (`docs/quality/planning-audit-v01.md`).
 - **Tareas Asignadas:** Preparar el entorno para el inicio de la Práctica 2 en Jira (Responsables: Todos los miembros).
 
 ---
@@ -322,7 +386,7 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 ### ACTA-07: Configuración de Jira Software (`GA05-GPS26`) y Reparto de Requisitos
 - **Fecha:** Miércoles, 21 de octubre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Creación de la organización `GA05-GPS26` y el proyecto Scrum *Team-managed* en Jira Software. Configuración de los estados del tablero (`TO DO`, `IN PROGRESS`, `IN REVIEW`, `DONE`), creación de las 5 Épicas (`EP-001` a `EP-005`) y los 6 Sprints (`IT-001` a `IT-006`). Asignación nominal del reparto de introducción de requisitos por miembro (Javier, Jaime, Álvaro, Manuel y Justo).
+- **Desarrollo:** Creación de la organización `GA05-GPS26` y el proyecto Scrum *Team-managed* en Jira Software. Configuración de los estados del tablero (`TO DO`, `IN PROGRESS`, `IN REVIEW`, `DONE`), creación de las 5 Épicas (`EP-001` a `EP-005`) y los **3 Sprints / 6 Iteraciones (`IT-001` a `IT-006`)**. Asignación nominal del reparto de introducción de requisitos por miembro (Javier, Jaime, Álvaro, Manuel y Justo).
 - **Tareas Asignadas:** Dar de alta las épicas, historias y subtareas `TK` asignadas en Jira (Responsables: Todos los miembros).
 
 ### ACTA-08: Volcado de Backlog en Jira, Predecesores y Estrategia de Ramas Git
@@ -338,13 +402,13 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 ### ACTA-09: Revisión del Feedback Docente (Entrega 1) y Ajuste de ProjectLibre
 - **Fecha:** Miércoles, 28 de octubre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Análisis de las observaciones del profesor sobre la Entrega 1 (duración errónea de sprints en ProjectLibre por calendarios por defecto, ceremonias de Scrum no asignadas a todo el equipo y coherencia de costes). Se ajustan los calendarios de recursos en ProjectLibre para que el proyecto abarque correctamente las 6 semanas completas y se programan las ceremonias con la participación de los 5 integrantes.
-- **Tareas Asignadas:** Actualizar el archivo `.pod` y la matriz de costes en el repositorio (Responsable: Jaime Arias).
+- **Desarrollo:** Análisis de las observaciones del profesor sobre la Entrega 1 (duración de iteraciones en ProjectLibre por calendarios por defecto, ceremonias de Scrum no asignadas a todo el equipo y coherencia de costes). Se ajustan los calendarios de recursos en ProjectLibre para que el proyecto abarque correctamente las **6 semanas completas** (del 12/10/2026 al 20/11/2026) y se programan las **25 ceremonias `MGT`** con la participación de los 5 integrantes (**160,0 h** de gestión + **198,0 h** técnicas = **358,0 h totales** y **11.045,00 €**).
+- **Tareas Asignadas:** Actualizar los archivos `.pod`, `.xml`, la hoja Excel maestra y la matriz de costes en el repositorio (Responsable: Jaime Arias).
 
 ### ACTA-10: Revisión del Feedback Docente (Entrega 2) y Estructura en Jira
 - **Fecha:** Sábado, 31 de octubre de 2026 | **Horario:** 10:00 – 12:00 (2 h) | **Modalidad:** Online (Discord)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Análisis del feedback de la Entrega 2 de Jira (necesidad de reflejar subtareas en `IT-002` a `IT-006` debido a la limitación de Jira de un solo `Assignee` por tarjeta, uso de etiquetas, descripciones completas con `spec.md` e inclusión de tareas de gestión `MGT`). Se acuerda dividir las historias compartidas en subtareas técnicas individuales y dar de alta las tareas `MGT` en los 6 Sprints.
+- **Desarrollo:** Análisis del feedback de la Entrega 2 de Jira (necesidad de reflejar subtareas en `IT-002` a `IT-006` debido a la limitación de Jira de un solo `Assignee` por tarjeta, uso de etiquetas, descripciones completas con `spec.md` e inclusión de tareas de gestión `MGT`). Se acuerda dividir las historias compartidas en subtareas técnicas individuales (`TK`) y dar de alta las tareas `MGT` en las 6 iteraciones.
 - **Tareas Asignadas:** Modificar las tarjetas en Jira y actualizar las tablas de asignación en la Wiki (Responsables: Todos los miembros).
 
 ---
@@ -354,8 +418,8 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 ### ACTA-11: Consolidación de Gráficas de Carga, Informes de Jira y Cierre de Tareas
 - **Fecha:** Miércoles, 4 de noviembre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Verificación final de los informes de Jira Software, comprobando que la carga horaria semanal de cada iteración se mantiene por debajo del techo de 47,5 h-p y que los costes totales ascienden exactamente a **8.200,00 €** (276 h totales). Generación de capturas de los informes de carga de trabajo por miembro e inserción en el informe de la Wiki.
-- **Tareas Asignadas:** Revisar la redacción final de las secciones 12.3 y 12.4 de la Wiki (Responsables: Javier García y Jaime Arias).
+- **Desarrollo:** Verificación final de los informes de ProjectLibre y Jira Software, comprobando que la carga técnica semanal de cada iteración se mantiene por debajo del techo de 47,5 h-p y que el proyecto consolidado suma exactamente **358,0 horas totales** (**198,0 h** técnicas + **160,0 h** de gestión) con un coste base de **11.045,00 €**. Generación de capturas de los diagramas de Gantt y de la carga de trabajo individual por miembro e inserción en la Sección 12 de la Wiki.
+- **Tareas Asignadas:** Revisar la redacción final de las secciones 12.3, 12.4, 12.5 y 12.6 de la Wiki (Responsables: Javier García y Jaime Arias).
 
 ### ACTA-12: Auditoría Final del Repositorio, Validación de Enlaces y Preparación de Entrega
 - **Fecha:** Sábado, 7 de noviembre de 2026 | **Horario:** 10:00 – 12:00 (2 h) | **Modalidad:** Online (Discord)
