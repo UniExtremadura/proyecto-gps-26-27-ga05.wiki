@@ -446,4 +446,6 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 - **Tareas Asignadas:** Completar el *merge* definitivo de `develop` a `main` tras la aprobación cruzada y registrar la entrega de la Práctica 3 en la plataforma docente (Responsables: Álvaro Martín y Jaime Arias).
 
 ### ➡️ Siguiente Paso
-👉 **[Continuar a la Sección 14: Gestión y Planificación del Proyecto en Jira Software ➔](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
+---
+
+[Continuar a la Sección 14: Gestión y Planificación del Proyecto en Jira Software →](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)
