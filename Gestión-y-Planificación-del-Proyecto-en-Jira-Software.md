@@ -14,14 +14,97 @@ Para trasladar la planificación de **Subsonic Festival** a Jira Software, el eq
 ### 13.2. Reparto de Introducción de Requisitos en Jira
 Para garantizar la trazabilidad con `docs/plan-subsonic-festival.xlsx` y la participación equitativa de todo el equipo en la herramienta, se acordó la siguiente distribución de responsabilidad para dar de alta y documentar los requisitos, subtareas y enlaces de precedencia en Jira:
 
-| Miembro del Equipo | Rol | Épica Creada | Historias de Usuario Introducidas (`US`) | Subtareas `IT-001` (`TK` / `MGT`) Introducidas y Ejecutadas | Carga US Documentada | Carga Asignada en `IT-001` |
+#### IT-001
+
+| Miembro del Equipo           | Rol            | Épica Creada                                     | Historias de Usuario Introducidas (`US`)                                                        | `TK` / `MGT` asignadas en `IT-001`                | Carga US Documentada | Carga Asignada en `IT-001` |
+| :--------------------------- | :------------- | :----------------------------------------------- | :---------------------------------------------------------------------------------------------- | :------------------------------------------------ | :------------------: | :------------------------: |
+| **Javier García Espina**     | Product Owner  | —                                                | `US-001`, `US-015` (2 US)                                                                       | `TK-002-1` (3 h)                                  |        26 h-p        |         **3 h-p**          |
+| **Jaime Arias Rodríguez**    | Scrum Master   | —                                                | `US-017` (1 US)                                                                                 | `MGT-1-1`, `MGT-1-2`, `MGT-1-3`, `MGT-1-4` (25 h) |        12 h-p        |         **25 h-p**         |
+| **Álvaro Martín Rodríguez**  | Tech Lead      | `EP-MGT`                                         | `US-003`, `US-006`, `US-009`, `US-011`, `US-012` (5 US)                                         | `TK-001-2` (3 h)                                  |        55 h-p        |         **3 h-p**          |
+| **Manuel Carvajal Tarifa**   | DevOps / QA    | —                                                | `US-002`, `US-004`, `US-005`, `US-007`, `US-008`, `US-010`, `US-013`, `US-014`, `US-016` (9 US) | `TK-001-3` (2 h), `TK-002-3` (4 h)                |       109 h-p        |         **6 h-p**          |
+| **Justo Cilleros Rodríguez** | Developer      | `EP-001`, `EP-002`, `EP-003`, `EP-004`, `EP-005` | — (0 US)                                                                                        | `TK-001-1` (5 h), `TK-002-2` (6 h)                |        0 h-p         |         **11 h-p**         |
+| **TOTAL EQUIPO**             | **5 Miembros** | **6 Épicas**                                     | **17 US**                                                                                       | **6 TK + 4 MGT = 10 ítems**                       |     **202 h-p**      |         **48 h-p**         |
+
+---
+
+#### IT-002
+
+| Miembro del Equipo | Rol | Épica Creada | Historias de Usuario Introducidas (`US`) | `TK` / `MGT` asignadas en `IT-002` | Carga US Documentada | Carga Asignada en `IT-002` |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Javier García Espina** | Product Owner | `EP-001` | `US-001`, `US-004`, `US-015` (3 US) | `TK-004-1` (1 TK) | 42 h-p | **3 h-p** (de 5,00 h disp.) |
-| **Jaime Arias Rodríguez** | Scrum Master | `EP-002` | `US-002`, `US-003`, `US-005` (3 US) | `TK-004-4` (1 TK) y ceremonias `MGT` | 28 h-p (+ 48 h `MGT`) | **3 h-p** (de 5,00 h disp.) |
-| **Álvaro Martín Rodríguez** | Tech Lead | `EP-003` | `US-006`, `US-007`, `US-009`, `US-017` (4 US) | `TK-001-2`, `TK-002-1` (2 TK) | 58 h-p | **7 h-p** (de 10,00 h disp.) |
-| **Manuel Carvajal Tarifa** | DevOps / QA | `EP-005` | `US-008`, `US-014`, `US-016` (3 US) | `TK-001-3`, `TK-002-3`, `TK-004-3` (3 TK) | 56 h-p | **11 h-p** (de 11,25 h disp.) |
-| **Justo Cilleros Rodríguez** | Developer | `EP-004` | `US-010`, `US-011`, `US-012`, `US-013` (4 US) | `TK-001-1`, `TK-002-2`, `TK-004-2` (3 TK) | 44 h-p | **16 h-p** (de 16,25 h disp.) |
-| **TOTAL EQUIPO** | **5 Miembros** | **5 Épicas** | **17 Historias de Usuario** | **10 Subtareas Técnicas (`TK`)** | **228 h-p** | **40 h-p** (de 47,50 h disp.) |
+| **Javier García Espina** | Product Owner | — | `US-001`, `US-015` (2 US) | `TK-004-4` (2 h), `TK-004-1` (3 h) | 26 h-p | **5 h-p** |
+| **Jaime Arias Rodríguez** | Scrum Master | — | `US-017` (1 US) | `TK-008-1` (4 h), `TK-004-2` (3 h), `MGT-2-1..4` (25 h) | 12 h-p | **32 h-p** |
+| **Álvaro Martín Rodríguez** | Tech Lead | `EP-MGT` | `US-003`, `US-006`, `US-009`, `US-011`, `US-012` (5 US) | `TK-006-2` (7 h) | 55 h-p | **7 h-p** |
+| **Manuel Carvajal Tarifa** | DevOps / QA | — | `US-002`, `US-004`, `US-005`, `US-007`, `US-008`, `US-010`, `US-013`, `US-014`, `US-016` (9 US) | `TK-008-2` (9 h), `TK-004-3` (5 h) | 109 h-p | **14 h-p** |
+| **Justo Cilleros Rodríguez** | Developer | `EP-001`, `EP-002`, `EP-003`, `EP-004`, `EP-005` | — (0 US) | `TK-006-1` (7 h) | 0 h-p | **7 h-p** |
+| **TOTAL EQUIPO** | **5 Miembros** | **6 Épicas** | **17 US** | **8 TK + 4 MGT = 12 ítems** | **202 h-p** | **65 h-p** |
+
+---
+
+#### IT-003
+
+| Miembro del Equipo | Rol | Épica Creada | Historias de Usuario Introducidas (`US`) | `TK` / `MGT` asignadas en `IT-003` | Carga US Documentada | Carga Asignada en `IT-003` |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Javier García Espina** | Product Owner | — | `US-001`, `US-015` (2 US) | `TK-009-1` (8 h) | 26 h-p | **8 h-p** |
+| **Jaime Arias Rodríguez** | Scrum Master | — | `US-017` (1 US) | `TK-014-1` (5 h), `MGT-3-1..4` (25 h) | 12 h-p | **30 h-p** |
+| **Álvaro Martín Rodríguez** | Tech Lead | `EP-MGT` | `US-003`, `US-006`, `US-009`, `US-011`, `US-012` (5 US) | `TK-009-2` (8 h) | 55 h-p | **8 h-p** |
+| **Manuel Carvajal Tarifa** | DevOps / QA | — | `US-002`, `US-004`, `US-005`, `US-007`, `US-008`, `US-010`, `US-013`, `US-014`, `US-016` (9 US) | `TK-014-2` (9 h) | 109 h-p | **9 h-p** |
+| **Justo Cilleros Rodríguez** | Developer | `EP-001`, `EP-002`, `EP-003`, `EP-004`, `EP-005` | — (0 US) | — | 0 h-p | **0 h-p** |
+| **TOTAL EQUIPO** | **5 Miembros** | **6 Épicas** | **17 US** | **4 TK + 4 MGT = 8 ítems** | **202 h-p** | **55 h-p** |
+
+---
+
+#### IT-004
+
+| Miembro del Equipo | Rol | Épica Creada | Historias de Usuario Introducidas (`US`) | `TK` / `MGT` asignadas en `IT-004` | Carga US Documentada | Carga Asignada en `IT-004` |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Javier García Espina** | Product Owner | — | `US-001`, `US-015` (2 US) | `TK-013-1` (5 h) | 26 h-p | **5 h-p** |
+| **Jaime Arias Rodríguez** | Scrum Master | — | `US-017` (1 US) | `TK-003-1` (5 h), `MGT-4-1..4` (25 h) | 12 h-p | **30 h-p** |
+| **Álvaro Martín Rodríguez** | Tech Lead | `EP-MGT` | `US-003`, `US-006`, `US-009`, `US-011`, `US-012` (5 US) | `TK-011-2` (6 h) | 55 h-p | **6 h-p** |
+| **Manuel Carvajal Tarifa** | DevOps / QA | — | `US-002`, `US-004`, `US-005`, `US-007`, `US-008`, `US-010`, `US-013`, `US-014`, `US-016` (9 US) | `TK-013-2` (5 h), `TK-010-2` (7 h) | 109 h-p | **12 h-p** |
+| **Justo Cilleros Rodríguez** | Developer | `EP-001`, `EP-002`, `EP-003`, `EP-004`, `EP-005` | — (0 US) | `TK-011-1` (5 h), `TK-010-1` (7 h) | 0 h-p | **12 h-p** |
+| **TOTAL EQUIPO** | **5 Miembros** | **6 Épicas** | **17 US** | **7 TK + 4 MGT = 11 ítems** | **202 h-p** | **65 h-p** |
+
+---
+
+#### IT-005
+
+| Miembro del Equipo | Rol | Épica Creada | Historias de Usuario Introducidas (`US`) | `TK` / `MGT` asignadas en `IT-005` | Carga US Documentada | Carga Asignada en `IT-005` |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Javier García Espina** | Product Owner | — | `US-001`, `US-015` (2 US) | `TK-016-1` (5 h) | 26 h-p | **5 h-p** |
+| **Jaime Arias Rodríguez** | Scrum Master | — | `US-017` (1 US) | `TK-017-1` (6 h), `MGT-5-1..4` (25 h) | 12 h-p | **31 h-p** |
+| **Álvaro Martín Rodríguez** | Tech Lead | `EP-MGT` | `US-003`, `US-006`, `US-009`, `US-011`, `US-012` (5 US) | `TK-016-2` (10 h) | 55 h-p | **10 h-p** |
+| **Manuel Carvajal Tarifa** | DevOps / QA | — | `US-002`, `US-004`, `US-005`, `US-007`, `US-008`, `US-010`, `US-013`, `US-014`, `US-016` (9 US) | `TK-005-2` (4 h) | 109 h-p | **4 h-p** |
+| **Justo Cilleros Rodríguez** | Developer | `EP-001`, `EP-002`, `EP-003`, `EP-004`, `EP-005` | — (0 US) | `TK-017-2` (6 h), `TK-005-1` (4 h) | 0 h-p | **10 h-p** |
+| **TOTAL EQUIPO** | **5 Miembros** | **6 Épicas** | **17 US** | **6 TK + 4 MGT = 10 ítems** | **202 h-p** | **60 h-p** |
+
+---
+
+#### IT-006
+
+| Miembro del Equipo | Rol | Épica Creada | Historias de Usuario Introducidas (`US`) | `TK` / `MGT` asignadas en `IT-006` | Carga US Documentada | Carga Asignada en `IT-006` |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Javier García Espina** | Product Owner | — | `US-001`, `US-015` (2 US) | `TK-015-1` (8 h) | 26 h-p | **8 h-p** |
+| **Jaime Arias Rodríguez** | Scrum Master | — | `US-017` (1 US) | `TK-012-2` (5 h), `MGT-6-1..4` (25 h) | 12 h-p | **30 h-p** |
+| **Álvaro Martín Rodríguez** | Tech Lead | `EP-MGT` | `US-003`, `US-006`, `US-009`, `US-011`, `US-012` (5 US) | `TK-007-2` (8 h) | 55 h-p | **8 h-p** |
+| **Manuel Carvajal Tarifa** | DevOps / QA | — | `US-002`, `US-004`, `US-005`, `US-007`, `US-008`, `US-010`, `US-013`, `US-014`, `US-016` (9 US) | `TK-015-2` (8 h) | 109 h-p | **8 h-p** |
+| **Justo Cilleros Rodríguez** | Developer | `EP-001`, `EP-002`, `EP-003`, `EP-004`, `EP-005` | — (0 US) | `TK-012-1` (4 h), `TK-007-1` (5 h) | 0 h-p | **9 h-p** |
+| **TOTAL EQUIPO** | **5 Miembros** | **6 Épicas** | **17 US** | **6 TK + 4 MGT = 10 ítems** | **202 h-p** | **63 h-p** |
+
+---
+
+#### Resumen de carga asignada por iteración
+
+| Iteración | Javier | Jaime | Álvaro | Manuel | Justo | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **IT-001** | 3 h | 25 h | 3 h | 6 h | 11 h | **48 h** |
+| **IT-002** | 5 h | 32 h | 7 h | 14 h | 7 h | **65 h** |
+| **IT-003** | 8 h | 30 h | 8 h | 9 h | 0 h | **55 h** |
+| **IT-004** | 5 h | 30 h | 6 h | 12 h | 12 h | **65 h** |
+| **IT-005** | 5 h | 31 h | 10 h | 4 h | 10 h | **60 h** |
+| **IT-006** | 8 h | 30 h | 8 h | 8 h | 9 h | **63 h** |
+| **TOTAL** | **34 h** | **178 h** | **42 h** | **53 h** | **49 h** | **356 h** |
+
+> Nota: del total de **356 h-p**, **206 h-p** corresponden a `TK` y **150 h-p** a ceremonias `MGT` (25 h-p × 6 iteraciones). La carga US documentada global es **202 h-p** y no varía por iteración.
 
 Cada elemento fue documentado incluyendo su código único, descripción en formato de historia de usuario, criterios de aceptación, etiquetas (`Must`/`Should`/`Could` y tipo), estimación en horas y enlaces de bloqueo (*is blocked by*) según el mapa de predecesores.
 
