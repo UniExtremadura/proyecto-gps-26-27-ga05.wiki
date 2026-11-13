@@ -20,6 +20,7 @@ Para enlazar automáticamente cada Historia de Usuario y subtarea técnica plani
 > *Figura 15.1: Instalación y activación de la extensión GitHub for Atlassian en Jira Cloud para su vinculación con la organización UniExtremadura.*
 
 
+<img width="483" height="232" alt="image" src="https://github.com/user-attachments/assets/4ed469a9-75a3-47c8-a915-7cfa4f16fda6" />
 > *Figura 15.2: Registro automático de comentario y transición a estado Finalizado en la incidencia SCRUM-103 (TK-017-2) generado mediante Smart Commit.*
 ---
 
