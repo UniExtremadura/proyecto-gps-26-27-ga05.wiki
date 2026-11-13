@@ -306,7 +306,7 @@ A continuación se muestra el desglose visual de la **carga de trabajo y uso de 
 
 ## 13. Actas de Reuniones del Proyecto — Subsonic Festival (Web Solutions SL - GA05)
 
-Este documento recoge el registro cronológico oficial de las reuniones bisemanales de seguimiento, planificación, refinamiento técnico y retrospectiva celebradas por el equipo **GA05 (Web Solutions SL)** a lo largo de las **6 semanas** de duración del proyecto de desarrollo para la Práctica 1 y Práctica 2 de Gestión de Proyectos Software (GPS).
+Este documento recoge el registro cronológico oficial de las reuniones bisemanales de seguimiento, planificación, refinamiento técnico, implementación y retrospectiva celebradas por el equipo **GA05 (Web Solutions SL)** a lo largo de las **7 semanas** de duración del proyecto de desarrollo para las Prácticas 1, 2 y 3 de Gestión de Proyectos Software (GPS).
 
 Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija de **dos sesiones de trabajo semanales**:
 - **Sesión Ordinaria 1 (Planificación, Análisis y Desarrollo):** Miércoles de 09:30 h a 11:30 h (2 horas).
@@ -314,7 +314,7 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 
 ---
 
-## Índice General de Actas (6 Semanas / 12 Sesiones)
+## Índice General de Actas (7 Semanas / 14 Sesiones)
 
 | Semana | Código | Fecha | Día y Horario | Objetivo Principal de la Sesión |
 | :---: | :---: | :---: | :--- | :--- |
@@ -328,8 +328,10 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 | **Semana 4** | **ACTA-08** | 25/10/2026 | Domingo (10:00 – 12:00) | Volcado de Backlog en Jira, Enlaces de Precedencia, Ramas Git / *Smart Commits* e Informes. |
 | **Semana 5** | **ACTA-09** | 28/10/2026 | Miércoles (09:30 – 11:30) | Revisión de Feedback Docente (Entrega 1): Ajuste de Calendarios, Ceremonias (`160 h`) y Costes en `.pod`. |
 | **Semana 5** | **ACTA-10** | 31/10/2026 | Sábado (10:00 – 12:00) | Revisión de Feedback Docente (Entrega 2): Subtareas en `IT-002`–`IT-006`, Etiquetas y `MGT` en Jira. |
-| **Semana 6** | **ACTA-11** | 04/11/2026 | Miércoles (09:30 – 11:30) | Consolidación de Gráficas de Carga, Informes de Jira y Cierre en **358,0 h / 11.045,00 €**. |
-| **Semana 6** | **ACTA-12** | 07/11/2026 | Sábado (10:00 – 12:00) | Auditoría Final del Repositorio, Validación de Enlaces de Wiki y Preparación de Entrega. |
+| **Semana 6** | **ACTA-11** | 04/11/2026 | Miércoles (09:30 – 11:30) | Consolidación de Gráficas de Carga, Informes de Jira, Cierre en **358,0 h / 11.045,00 €** e Inicio de *Smart Commits*. |
+| **Semana 6** | **ACTA-12** | 07/11/2026 | Sábado (10:00 – 12:00) | Auditoría Final del Repositorio, Validación de Enlaces de Wiki, Preparación de Entrega y *Commits* de Implementación. |
+| **Semana 7** | **ACTA-13** | 11/11/2026 | Miércoles (09:30 – 11:30) | Implementación bajo Flujo *GitFlow*, *Smart Commits* y Protección de Ramas (`develop` / `main`). |
+| **Semana 7** | **ACTA-14** | 13/11/2026 | Viernes (10:00 – 12:00) | Revisión Cruzada de *Pull Requests*, Integración `develop` ➔ `main`, Informes Individuales y Entrega Final. |
 
 ---
 
@@ -415,17 +417,33 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 
 ## SEMANA 6
 
-### ACTA-11: Consolidación de Gráficas de Carga, Informes de Jira y Cierre de Tareas
+### ACTA-11: Consolidación de Gráficas de Carga, Informes de Jira, Cierre de Tareas e Inicio de Implementación
 - **Fecha:** Miércoles, 4 de noviembre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Verificación final de los informes de ProjectLibre y Jira Software, comprobando que la carga técnica semanal de cada iteración se mantiene por debajo del techo de 47,5 h-p y que el proyecto consolidado suma exactamente **358,0 horas totales** (**198,0 h** técnicas + **160,0 h** de gestión) con un coste base de **11.045,00 €**. Generación de capturas de los diagramas de Gantt y de la carga de trabajo individual por miembro e inserción en la Sección 12 de la Wiki.
-- **Tareas Asignadas:** Revisar la redacción final de las secciones 12.3, 12.4, 12.5 y 12.6 de la Wiki (Responsables: Javier García y Jaime Arias).
+- **Desarrollo:** Verificación final de los informes de ProjectLibre y Jira Software, comprobando que la carga técnica semanal de cada iteración se mantiene por debajo del techo de 47,5 h-p y que el proyecto consolidado suma exactamente **358,0 horas totales** (**198,0 h** técnicas + **160,0 h** de gestión) con un coste base de **11.045,00 €**. Generación de capturas de los diagramas de Gantt y de la carga de trabajo individual por miembro e inserción en la Sección 12 de la Wiki. Adicionalmente, durante esta semana se inicia también la fase de **implementación del proyecto**, configurando la integración **GitHub for Jira** y añadiendo los primeros *commits* de desarrollo vinculados a las tareas de Jira mediante *Smart Commits* (`<ISSUE_KEY> #time ... #comment ...`) sobre ramas independientes.
+- **Tareas Asignadas:** Revisar la redacción final de las secciones 12.3, 12.4, 12.5 y 12.6 de la Wiki (Responsables: Javier García y Jaime Arias) y avanzar en la codificación de los primeros requisitos asignados realizando *Smart Commits* (Responsables: Todos los miembros).
 
-### ACTA-12: Auditoría Final del Repositorio, Validación de Enlaces y Preparación de Entrega
+### ACTA-12: Auditoría Final del Repositorio, Validación de Enlaces, Preparación de Entrega y *Commits* de Implementación
 - **Fecha:** Sábado, 7 de noviembre de 2026 | **Horario:** 10:00 – 12:00 (2 h) | **Modalidad:** Online (Discord)
 - **Asistentes:** 100% del equipo.
-- **Desarrollo:** Revisión integral de los entregables: comprobación de enlaces públicos al proyecto de Jira (`GA05-GPS26`), verificación de la estructura del repositorio en GitHub (`proyecto-gps-26-27-ga05`), revisión de actas, informes de auditoría con agentes y archivos de planificación. Cierre formal de la documentación de la Práctica 2.
-- **Tareas Asignadas:** Marcar la tarea como entregada enviando los enlaces definitivos de Git y Jira (Responsable: Jaime Arias - Scrum Master).
+- **Desarrollo:** Revisión integral de los entregables: comprobación de enlaces públicos al proyecto de Jira (`GA05-GPS26`), verificación de la estructura del repositorio en GitHub (`proyecto-gps-26-27-ga05`), revisión de actas, informes de auditoría con agentes y archivos de planificación. Cierre formal de la documentación de la Práctica 2. Asimismo, se continúa avanzando en la **implementación del código** durante esta semana, incorporando nuevos *commits* en ramas de funcionalidad (`feature/`) y registrando el tiempo dedicado y los avances directamente en Jira mediante *Smart Commits*.
+- **Tareas Asignadas:** Marcar la tarea como entregada enviando los enlaces definitivos de Git y Jira (Responsable: Jaime Arias - Scrum Master) y proseguir con el desarrollo de las Historias de Usuario en ramas separadas (Responsables: Todos los miembros).
+
+---
+
+## SEMANA 7
+
+### ACTA-13: Desarrollo bajo Flujo *GitFlow*, *Smart Commits* y Protección de Ramas (`develop` / `main`)
+- **Fecha:** Miércoles, 11 de noviembre de 2026 | **Horario:** 09:30 – 11:30 (2 h) | **Modalidad:** Presencial (Lab EPCC)
+- **Asistentes:** 100% del equipo.
+- **Desarrollo:** Ejecución intensiva de la fase de **implementación e integración del proyecto (Práctica 3)** siguiendo el flujo de trabajo **GitFlow** sobre el repositorio compartido `UniExtremadura/proyecto-gps-26-27-ga05`. Cada integrante desarrolla sus requisitos asignados (Historias de Usuario / tareas) en ramas independientes (`feature/<ISSUE_KEY>`). Para garantizar la trazabilidad completa entre el IDE, GitHub y Jira Software, se emplea el agente `jira-smartcommit-generator` para estructurar los mensajes de *Smart Commit*, registrando automáticamente el tiempo invertido (`#time`), documentando cada avance (`#comment`) y actualizando el estado de las incidencias al finalizar (`#resolve` / `#done`). De forma adicional, se configuran reglas de protección en las ramas `develop` y `main` para que toda integración desde ramas de funcionalidad se realice mediante *Pull Request* aprobada por al menos otro miembro del equipo, gestionando la resolución de conflictos de fusión antes del *merge*.
+- **Tareas Asignadas:** Completar la codificación de los requisitos pendientes con *Smart Commits*, abrir las *Pull Requests* hacia `develop` y elaborar los informes individuales de gestión dentro de cada equipo liderado (Responsables: Todos los miembros).
+
+### ACTA-14: Revisión Cruzada de *Pull Requests*, Integración `develop` ➔ `main` y Entrega Final (Práctica 3)
+- **Fecha:** Viernes, 13 de noviembre de 2026 | **Horario:** 10:00 – 12:00 (2 h) | **Modalidad:** Online (Discord)
+- **Asistentes:** 100% del equipo.
+- **Desarrollo:** Revisión por pares (*Peer Review*) y aprobación de las últimas *Pull Requests* abiertas hacia la rama `develop`. Tras verificar la integración correcta de todos los módulos implementados y comprobar en Jira la vinculación de las ramas, *Smart Commits* y *Pull Requests* en cada tarjeta, se ejecuta la fusión final de la rama `develop` en la rama principal `main`. Se incorporan en la Wiki los informes individuales de cada miembro detallando la gestión realizada dentro de su respectivo equipo liderado y se valida la entrega final de la Práctica 3 el 13 de noviembre de 2026.
+- **Tareas Asignadas:** Completar el *merge* definitivo de `develop` a `main` tras la aprobación cruzada y registrar la entrega de la Práctica 3 en la plataforma docente (Responsables: Álvaro Martín y Jaime Arias).
 
 ### ➡️ Siguiente Paso
 👉 **[Continuar a la Sección 14: Gestión y Planificación del Proyecto en Jira Software ➔](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
