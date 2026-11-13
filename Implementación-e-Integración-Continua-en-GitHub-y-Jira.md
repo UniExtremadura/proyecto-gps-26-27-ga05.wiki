@@ -16,6 +16,8 @@ Para enlazar automáticamente cada Historia de Usuario y subtarea técnica plani
 2. **Conexión con el repositorio del proyecto:** Una vez aprobada la solicitud, se vinculó el repositorio compartido **`UniExtremadura/proyecto-gps-26-27-ga05`**, completando la sincronización inicial del historial (*Backfill status: FINISHED*).
 3. **Vinculación automática en el panel de Desarrollo:** Al incluir la clave única de cada incidencia de Jira (`SCRUM-XX`) en el nombre de las ramas, en los mensajes de *commit* y en los títulos de las *Pull Requests*, Jira muestra en tiempo real dentro de cada tarjeta todas las ramas abiertas, *commits* realizados, *Pull Requests* asociadas y horas imputadas.
 
+<img width="1817" height="617" alt="image" src="https://github.com/user-attachments/assets/9e50e11e-6cc6-4963-a13e-234c16a49b93" />
+
 <img width="1915" height="966" alt="image" src="https://github.com/user-attachments/assets/b83034cd-dd42-4bd7-a77a-61df176fbb16" />
 
 📸 **[AÑADIR CAPTURA 15.1.B: Vista detallada de una incidencia en Jira (`SCRUM-XX`) donde se vea el panel lateral de `Desarrollo` con sus ramas, commits, Pull Requests y tiempo registrado]**
