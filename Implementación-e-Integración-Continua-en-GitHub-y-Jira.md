@@ -147,7 +147,7 @@ Al inicio de cada iteración (`IT-001` a `IT-006`), cada integrante revisó las 
 
 Tras completar la implementación de las 37 subtareas técnicas, aprobar todas las *Pull Requests* hacia `develop` y ejecutar la integración final en `main`, se verificó en Jira Software (`GA05-GPS26`) el cierre de las incidencias y la consolidación de horas registradas mediante *Smart Commits*.
 
-<img width="1680" height="693" alt="image" src="https://github.com/user-attachments/assets/c876d2f8-5b39-469b-8e50-7f6f36db3631" />
+<img width="2000" height="693" alt="image" src="https://github.com/user-attachments/assets/c876d2f8-5b39-469b-8e50-7f6f36db3631" />
 <img width="1680" height="688" alt="image" src="https://github.com/user-attachments/assets/bcab4957-5612-46b2-8e5b-16198e83eb41" />
 <img width="1677" height="685" alt="image" src="https://github.com/user-attachments/assets/fd8b13df-61e9-4f6b-8777-67fae87bd0c2" />
 <img width="1681" height="692" alt="image" src="https://github.com/user-attachments/assets/35916e89-8150-4088-b421-0a63015afd49" />
