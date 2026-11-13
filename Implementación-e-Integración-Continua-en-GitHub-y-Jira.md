@@ -75,7 +75,11 @@ Para mantener sincronizado el progreso del código con Jira Software desde el ID
 | `feature/US13-TK-0013-1-sales-metric-api` | `SCRUM-82` | `SCRUM-82 #time 5h #comment Implementada API de métricas de ventas para proveedores #resolve` | Vincula commit, imputa `5h` y documenta la API de métricas. |
 | `feature/US15_tk-015-2_Stats_UI_and_Export` | `SCRUM-105` | `SCRUM-105 #time 8h #comment Anadida vista de estadisticas de administrador con exportacion CSV #resolve` | Vincula commit, imputa `8h` y enlaza la PR #76 a la tarjeta. |
 
-📸 **[AÑADIR CAPTURA 15.3: Pestaña `Historial` o `Registro de trabajo` dentro de una incidencia de Jira donde se observen las horas imputadas automáticamente y el comentario generado por el Smart Commit]**
+---
+
+<img width="477" height="597" alt="image" src="https://github.com/user-attachments/assets/25c7c006-13ed-4c3c-bb95-0b8d49ff0a57" />
+
+> *Figura 15.5: Registro automático en Jira Software del comentario técnico, imputación de tiempo y transición de estado generados mediante Smart Commit.*
 
 ---
 
