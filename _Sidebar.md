@@ -8,8 +8,8 @@
   * [Fase 5: Planificación ProjectLibre (12)](Home#12-planificación-operativa-del-proyecto-hito-4---projectlibre)
 
 * **[13. Planificación y Gestión en Jira](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)**
-  * [13.1. Configuración de Jira](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#11-proceso-de-configuración-seguido)
-  * [13.2. Reparto de Carga](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#12-reparto-de-introducción-de-requisitos-en-jira)
-  * [13.3. Análisis de Informes](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#13-análisis-de-la-asignación-de-tareas-y-carga-mediante-informes-de-jira)
-  * [13.4. Informe del proyecto y el equipo](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#14-informe-del-proyecto-y-el-equipo)
-  * [13.5. Conclusiones](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#15-conclusiones)
+  * [13.1. Configuración de Jira](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#131-proceso-de-configuración-seguido)
+  * [13.2. Reparto de Carga](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#132-reparto-de-introducción-de-requisitos-en-jira)
+  * [13.3. Análisis de Informes](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#133-análisis-de-la-asignación-de-tareas-y-carga-mediante-informes-de-jira)
+  * [13.4. Informe del proyecto y el equipo](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#134-informe-del-proyecto-y-el-equipo)
+  * [13.5. Conclusiones](Gestión-y-Planificación-del-Proyecto-en-Jira-Software#135-conclusiones)
