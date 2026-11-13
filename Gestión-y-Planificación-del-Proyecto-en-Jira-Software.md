@@ -36,15 +36,20 @@ Una vez volcada la planificación completa (228 h-p de desarrollo distribuidas e
 
 ---
 
-<img width="1753" height="691" alt="image" src="https://github.com/user-attachments/assets/d475ef17-827c-4166-b688-f618acf8c177" />
+<img width="810" height="314" alt="image" src="https://github.com/user-attachments/assets/2a08485c-5b05-49c2-a4d4-e8dd95c9a16e" />
+<img width="808" height="697" alt="image" src="https://github.com/user-attachments/assets/70d85989-08a4-42df-b0b0-9f1d3a91004c" />
+
 
 > *Figura 13.1: Vista del Cronograma (Roadmap) de Jira mostrando la alineación de las 5 Épicas y las Historias de Usuario a lo largo de los 6 Sprints del proyecto GA05-GPS26.*
 
 ---
 
-<img width="1807" height="603" alt="image" src="https://github.com/user-attachments/assets/d4a5155e-41bf-4e3f-aa16-ff2e7fe710c7" />
+<img width="1622" height="665" alt="image" src="https://github.com/user-attachments/assets/ee6ea987-b55e-483b-b2c4-f422417f458b" />
+<img width="1620" height="713" alt="image" src="https://github.com/user-attachments/assets/1f0efd0f-86f3-44f8-bfbd-2e42545a747d" />
+<img width="1621" height="707" alt="image" src="https://github.com/user-attachments/assets/6fdc6e39-1ae8-4f0e-9827-c33b3ccca04b" />
 
-> *Figura 13.2: Estructura del Backlog global en Jira con la distribución de las 17 Historias de Usuario y 10 Subtareas Técnicas en las iteraciones IT-001 a IT-006.*
+
+> *Figura 13.2: Estructura del Backlog global en Jira con la distribución de las 17 Historias de Usuario y 37 Subtareas Técnicas en las iteraciones IT-001 a IT-006.*
 
 ---
 
@@ -57,9 +62,9 @@ Una vez volcada la planificación completa (228 h-p de desarrollo distribuidas e
 
 ---
 
-<img width="725" height="685" alt="image" src="https://github.com/user-attachments/assets/552549e0-11b8-42f2-9d6a-8622c9ea8afc" />
+<img width="791" height="753" alt="image" src="https://github.com/user-attachments/assets/c36dcb15-f2b1-410c-bccc-a9801c63dd0e" />
 
-> *Figura 13.3: Panel de Resumen de Jira mostrando el volumen total de actividades (32), el desglose por tipo/prioridad y el reparto porcentual de carga de trabajo por miembro.*
+> *Figura 13.3: Panel de Resumen de Jira mostrando el volumen total de actividades (85), el desglose por tipo/prioridad y el reparto porcentual de carga de trabajo por miembro.*
 
 ---
 
