@@ -16,12 +16,11 @@ Para enlazar automáticamente cada Historia de Usuario y subtarea técnica plani
 2. **Conexión con el repositorio del proyecto:** Una vez aprobada la solicitud, se vinculó el repositorio compartido **`UniExtremadura/proyecto-gps-26-27-ga05`**, completando la sincronización inicial del historial (*Backfill status: FINISHED*).
 3. **Vinculación automática en el panel de Desarrollo:** Al incluir la clave única de cada incidencia de Jira (`SCRUM-XX`) en el nombre de las ramas, en los mensajes de *commit* y en los títulos de las *Pull Requests*, Jira muestra en tiempo real dentro de cada tarjeta todas las ramas abiertas, *commits* realizados, *Pull Requests* asociadas y horas imputadas.
 
-
+<img width="483" height="232" alt="Captura de pantalla 2026-11-13 223306" src="https://github.com/user-attachments/assets/2d4b2e49-f512-49e4-b220-fd197d728c1e" />
 > *Figura 15.1: Instalación y activación de la extensión GitHub for Atlassian en Jira Cloud para su vinculación con la organización UniExtremadura.*
 
 
 <img width="483" height="232" alt="image" src="https://github.com/user-attachments/assets/4ed469a9-75a3-47c8-a915-7cfa4f16fda6" />
-
 > *Figura 15.2: Registro automático de comentario y transición a estado Finalizado en la incidencia SCRUM-103 (TK-017-2) generado mediante Smart Commit.*
 ---
 
