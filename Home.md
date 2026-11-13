@@ -137,13 +137,21 @@ Para garantizar entregas consistentes y alineadas con el *Team Charter*, se han 
  
 ## 9. Estructura y Trazabilidad del Repositorio
  
-Toda la documentación técnica y archivos de planificación del proyecto se encuentran centralizados en las siguientes rutas oficiales del repositorio:
+Toda la documentación técnica, planificación e implementación del código fuente del proyecto se encuentran centralizadas en las siguientes rutas oficiales del repositorio:
  
 ```text
 proyecto-gps-26-27-ga05/
+├── .github/
+│   └── agents/                                         # Agentes IA de auditoría y Smart Commits
 ├── .specify/
 │   └── memory/
 │       └── constitution.md                             # Reglas del proyecto y gobierno
+├── backend/                                            # API REST, lógica de negocio, seguridad y tests (FastAPI)
+│   ├── src/
+│   │   ├── controller/                                 # Endpoints y registro centralizado de routers
+│   │   ├── model/                                      # Modelos de datos y esquemas
+│   │   └── service/                                    # Servicios de autenticación, catálogo, proveedores y métricas
+│   └── tests/                                          # Pruebas unitarias y de integración
 ├── docs/
 │   ├── organization/
 │   │   ├── Planificacion_Subsonic_Festival.xlsx        # Hoja maestra de planificación
@@ -154,21 +162,27 @@ proyecto-gps-26-27-ga05/
 │   └── quality/
 │       ├── definition-of-ready.md                      # Criterios de entrada a desarrollo
 │       └── definition-of-done.md                       # Criterios de aceptación y merge
-└── specs/
-    └── product/
-        ├── mission.md                                  # Misión, problema y propuesta de valor
-        ├── goals.md                                    # Objetivos, métricas, alcance y límites
-        ├── EP-001-autenticacion-y-roles/
-        │   └── spec.md                                 # Historias US-001 a US-005
-        ├── EP-002-catalogo-y-busqueda/
-        │   └── spec.md                                 # Historias US-006 y US-007
-        ├── EP-003-gestion-eventos-entradas/
-        │   └── spec.md                                 # Historia US-008
-        ├── EP-004-servicios-proveedores/
-        │   └── spec.md                                 # Historias US-009 a US-013
-        └── EP-005-administracion-y-seguridad/
-            └── spec.md                                 # Historias US-014 a US-017
-```
+├── frontend/                                           # Aplicación web SPA modular (HTML, CSS y JavaScript)
+│   ├── css/                                            # Hojas de estilo de vistas y componentes
+│   ├── js/                                             # Controladores de vistas, rutas y consumo de API
+│   └── index.html                                      # Punto de entrada de la interfaz web
+├── specs/
+│   └── product/
+│       ├── mission.md                                  # Misión, problema y propuesta de valor
+│       ├── goals.md                                    # Objetivos, métricas, alcance y límites
+│       ├── EP-001-autenticacion-y-roles/
+│       │   └── spec.md                                 # Historias US-001 a US-005
+│       ├── EP-002-catalogo-y-busqueda/
+│       │   └── spec.md                                 # Historias US-006 y US-007
+│       ├── EP-003-gestion-eventos-entradas/
+│       │   └── spec.md                                 # Historia US-008
+│       ├── EP-004-servicios-proveedores/
+│       │   └── spec.md                                 # Historias US-009 a US-013
+│       └── EP-005-administracion-y-seguridad/
+│           └── spec.md                                 # Historias US-014 a US-017
+├── .gitignore                                          # Exclusión de entornos virtuales, caché y archivos temporales
+└── README.md                                           # Presentación del proyecto e integrantes del grupo GA05
+
 ---
 
 ## 10. Auditoría de Requisitos y Trazabilidad de IA
