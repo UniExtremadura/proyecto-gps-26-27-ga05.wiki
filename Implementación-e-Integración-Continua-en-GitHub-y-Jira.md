@@ -45,7 +45,9 @@ Se activaron **reglas de protección (*Branch protection rules*)** en GitHub tan
 
 > *Figura 15.3: Configuración de las reglas de protección de ramas (Branch protection rules) en GitHub para main y develop, exigiendo revisión por pares mediante Pull Request y aprobación explícita antes del merge.*
 
-📸 **[AÑADIR CAPTURA 15.2.B: Pestaña `Pull requests` de GitHub (con filtro `Closed`/`Merged`) o gráfico de red en `Insights -> Network` mostrando las ramas integradas en `develop` y la fusión final en `main`]**
+<img width="832" height="722" alt="image" src="https://github.com/user-attachments/assets/da812182-1997-42ba-8273-c2c693b55654" />
+
+> *Figura 15.4: Trazabilidad del flujo de trabajo GitFlow en GitHub, evidenciando la integración de las ramas de funcionalidad (feature/) hacia develop mediante Pull Requests revisadas y la fusión final hacia main.*
 
 ---
 
