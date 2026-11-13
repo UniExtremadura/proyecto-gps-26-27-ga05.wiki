@@ -31,7 +31,7 @@ Siguiendo las directrices de la práctica y los acuerdos de calidad de nuestro *
 * **`develop`:** Rama intermedia de integración continua donde convergen todas las funcionalidades completadas y revisadas a lo largo de las 6 iteraciones antes de pasar a `main`.
 * **`feature/<US_TK_Descripcion>`:** Ramas independientes creadas a partir de `develop` para implementar cada requisito/subtarea de forma aislada sin interferir en el trabajo del resto del equipo (por ejemplo: `feature/US1_tk-001-3_Testing_Auth`, `feature/US13-TK-0013-1-sales-metric-api` o `feature/US15_tk-015-2_Stats_UI_and_Export`).
 
-#### B) Protección de ramas y revisión por pares (Punto Opcional)
+#### B) Protección de ramas y revisión por pares
 Se activaron **reglas de protección (*Branch protection rules*)** en GitHub tanto en **`develop`** como en **`main`**:
 * **Bloqueo de `push` directo:** Ningún miembro puede enviar *commits* directamente a `develop` ni a `main`.
 * **Pull Requests obligatorias y aprobación cruzada:** Para fusionar cualquier rama `feature/` en `develop` (y posteriormente `develop` en `main`), es obligatorio abrir una **Pull Request**, resolver cualquier conflicto de fusión entre archivos compartidos (`app.js`, `extra_routes.py`, `controller.py`, `config.py`) y obtener **1 aprobación explícita (*Approve*)** para develop y **2 aprobaciones explícitas (*Approve*)** para main de otros integrante del grupo.
