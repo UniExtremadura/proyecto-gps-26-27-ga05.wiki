@@ -2,16 +2,16 @@
 
 ---
 
-## 13. Gestión y Planificación del Proyecto en Jira Software
+## 14. Gestión y Planificación del Proyecto en Jira Software
 
-### 13.1. Proceso de Configuración Seguido
+### 14.1. Proceso de Configuración Seguido
 Para trasladar la planificación de **Subsonic Festival** a Jira Software, el equipo ha seguido el siguiente flujo de trabajo:
 1. **Creación de Organización y Proyecto:** Se creó la organización `GA05-GPS26` bajo la licencia *Jira Software Free* y se configuró el proyecto `GA05-GPS26` empleando la plantilla **Scrum** en modalidad **Gestionado por el equipo** (*Team-managed*).
 2. **Gestión de Usuarios y Permisos:** Se invitó a los 5 integrantes de Web Solutions SL asignándoles el rol de **Administrador** para permitir la creación de sprints, épicas, versiones y enlaces de dependencia.
 3. **Activación de Módulos y Flujo de Trabajo:** En el apartado de *Funciones*, se habilitaron las vistas de **Cronograma**, **Backlog**, **Tablero**, **Versiones** e **Informes**, además de la **Estimación en tiempo** (en horas). El tablero se estructuró en cuatro columnas alineadas con nuestro *Definition of Done*: `TO DO`, `IN PROGRESS`, `IN REVIEW` y `DONE`.
 4. **Estructuración de Épicas, Versiones y Sprints:** Se registraron las 5 Épicas (`EP-001` a `EP-005`), las 3 *Releases* del producto (`v1.0`, `v2.0` y `v3.0`) y los 6 Sprints semanales (`IT-001` a `IT-006`).
 
-### 13.2. Reparto de Introducción de Requisitos en Jira
+### 14.2. Reparto de Introducción de Requisitos en Jira
 Para garantizar la trazabilidad con `docs/plan-subsonic-festival.xlsx` y la participación equitativa de todo el equipo en la herramienta, se acordó la siguiente distribución de responsabilidad para dar de alta y documentar los requisitos, subtareas y enlaces de precedencia en Jira:
 
 | Miembro | Rol | Épica creada | US introducidas | Carga US doc. | IT-001 | IT-002 | IT-003 | IT-004 | IT-005 | IT-006 | Total TK/MGT |
@@ -43,7 +43,7 @@ Para garantizar la trazabilidad con `docs/plan-subsonic-festival.xlsx` y la part
 
 Cada elemento fue documentado incluyendo su código único, descripción en formato de historia de usuario, criterios de aceptación, etiquetas (`Must`/`Should`/`Could` y tipo), estimación en horas y enlaces de bloqueo (*is blocked by*) según el mapa de predecesores.
 
-### 13.3. Análisis de la Asignación de Tareas y Carga mediante Informes de Jira
+### 14.3. Análisis de la Asignación de Tareas y Carga mediante Informes de Jira
 
 Una vez volcada la planificación completa (228 h-p de desarrollo distribuidas en 6 iteraciones y 48 h de ceremonias de gestión Scrum), se analizó la distribución del trabajo por sprint y por integrante a través de las vistas de resumen e informes de Jira:
 
@@ -86,14 +86,14 @@ Una vez volcada la planificación completa (228 h-p de desarrollo distribuidas e
 
 ---
 
-### 13.4. Informe del proyecto y el equipo
+### 14.4. Informe del proyecto y el equipo
 
 <img width="758" height="855" alt="image" src="https://github.com/user-attachments/assets/912654c6-7070-4152-a383-148d4b25d6ab" />
 
 > *Figura 13.4: Informe de Resumen del proyecto y el equipo de Jira, mostrando el total de las actividades creadas y asignaciones a los miembros del equipo.*
 ---
 
-### 13.5. Conclusiones
+### 14.5. Conclusiones
 1. **Control visual de dependencias:** El uso de enlaces de tipo *is blocked by* en Jira permite detectar inmediatamente cuellos de botella críticos en la iteración `IT-001`, donde `US-001` y `US-002` actúan como habilitadores arquitectónicos del resto del catálogo.
 2. **Prevención de sobreasignaciones:** Los indicadores de horas por Sprint en el Backlog de Jira confirman que ninguna de las 6 iteraciones supera el techo de 47,5 h-p semanales del equipo, manteniendo un margen de contingencia global de 57 h-p para imprevistos o corrección de errores.
 3. **Alineación entre roles y carga:** Los informes de asignación evidencian una separación clara entre los perfiles con mayor dedicación al código y pruebas (Developer, QA y Tech Lead) y los perfiles centrados en gobierno, priorización y ceremonias ágiles (Product Owner y Scrum Master).
