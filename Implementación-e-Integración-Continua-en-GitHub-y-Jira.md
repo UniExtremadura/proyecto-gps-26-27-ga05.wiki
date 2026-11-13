@@ -16,10 +16,13 @@ Para enlazar automáticamente cada Historia de Usuario y subtarea técnica plani
 2. **Conexión con el repositorio del proyecto:** Una vez aprobada la solicitud, se vinculó el repositorio compartido **`UniExtremadura/proyecto-gps-26-27-ga05`**, completando la sincronización inicial del historial (*Backfill status: FINISHED*).
 3. **Vinculación automática en el panel de Desarrollo:** Al incluir la clave única de cada incidencia de Jira (`SCRUM-XX`) en el nombre de las ramas, en los mensajes de *commit* y en los títulos de las *Pull Requests*, Jira muestra en tiempo real dentro de cada tarjeta todas las ramas abiertas, *commits* realizados, *Pull Requests* asociadas y horas imputadas.
 
+---
+
 <img width="1500" height="464" alt="Captura de pantalla 2026-11-13 223306" src="https://github.com/user-attachments/assets/2d4b2e49-f512-49e4-b220-fd197d728c1e" />
 
 > *Figura 15.1: Instalación y activación de la extensión GitHub for Atlassian en Jira Cloud para su vinculación con la organización UniExtremadura.*
 
+---
 
 <img width="483" height="232" alt="image" src="https://github.com/user-attachments/assets/4ed469a9-75a3-47c8-a915-7cfa4f16fda6" />
 
@@ -41,9 +44,13 @@ Se activaron **reglas de protección (*Branch protection rules*)** en GitHub tan
 * **Pull Requests obligatorias y aprobación cruzada:** Para fusionar cualquier rama `feature/` en `develop` (y posteriormente `develop` en `main`), es obligatorio abrir una **Pull Request**, resolver cualquier conflicto de fusión entre archivos compartidos (`app.js`, `extra_routes.py`, `controller.py`, `config.py`) y obtener **1 aprobación explícita (*Approve*)** para develop y **2 aprobaciones explícitas (*Approve*)** para main de otros integrante del grupo.
 * **Limpieza de ramas:** Tras completarse el *merge* de cada Pull Request en `develop`, se elimina la rama `feature/` correspondiente tanto en remoto como en local.
 
+---
+
 <img width="592" height="118" alt="image" src="https://github.com/user-attachments/assets/5b27117f-f08f-4d51-8e11-1160f7645b85" />
 
 > *Figura 15.3: Configuración de las reglas de protección de ramas (Branch protection rules) en GitHub para main y develop, exigiendo revisión por pares mediante Pull Request y aprobación explícita antes del merge.*
+
+---
 
 <img width="832" height="722" alt="image" src="https://github.com/user-attachments/assets/da812182-1997-42ba-8273-c2c693b55654" />
 
