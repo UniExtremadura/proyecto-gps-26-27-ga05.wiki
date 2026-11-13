@@ -17,10 +17,10 @@ Para enlazar automáticamente cada Historia de Usuario y subtarea técnica plani
 3. **Vinculación automática en el panel de Desarrollo:** Al incluir la clave única de cada incidencia de Jira (`SCRUM-XX`) en el nombre de las ramas, en los mensajes de *commit* y en los títulos de las *Pull Requests*, Jira muestra en tiempo real dentro de cada tarjeta todas las ramas abiertas, *commits* realizados, *Pull Requests* asociadas y horas imputadas.
 
 Instación de Gira y asocio con UniExtremadura:
-<img width="1612" height="432" alt="image" src="https://github.com/user-attachments/assets/62b8e528-3be0-4698-b59a-e70f43b45b4d" />
+> *Figura 15.1: Instalación y activación de la extensión GitHub for Atlassian en Jira Cloud para su vinculación con la organización UniExtremadura.*
 
 Ejemplo de smartCommit:
-<img width="670" height="172" alt="image" src="https://github.com/user-attachments/assets/ed1c354a-1382-4eba-8e32-799b7826b7bc" />
+> *Figura 15.2: Registro automático de comentario y transición a estado Finalizado en la incidencia SCRUM-103 (TK-017-2) generado mediante Smart Commit.*
 ---
 
 ### 15.2. Estrategia de Ramas (*GitFlow*) y Protección de Ramas
