@@ -146,11 +146,11 @@ proyecto-gps-26-27-ga05/
 ├── .specify/
 │   └── memory/
 │       └── constitution.md                             # Reglas del proyecto y gobierno
-├── backend/                                            # API REST, lógica de negocio, seguridad y tests (FastAPI)
+├── backend/                                            # API REST en FastAPI con MongoDB
 │   ├── src/
-│   │   ├── controller/                                 # Endpoints y registro centralizado de routers
-│   │   ├── model/                                      # Modelos de datos y esquemas
-│   │   └── service/                                    # Servicios de autenticación, catálogo, proveedores y métricas
+│   │   ├── controller/                                 # Endpoints y rutas de la API
+│   │   ├── model/                                      # Modelos y esquemas de datos
+│   │   └── service/                                    # Lógica de negocio, seguridad y métricas
 │   └── tests/                                          # Pruebas unitarias y de integración
 ├── docs/
 │   ├── organization/
@@ -162,9 +162,9 @@ proyecto-gps-26-27-ga05/
 │   └── quality/
 │       ├── definition-of-ready.md                      # Criterios de entrada a desarrollo
 │       └── definition-of-done.md                       # Criterios de aceptación y merge
-├── frontend/                                           # Aplicación web SPA modular (HTML, CSS y JavaScript)
+├── frontend/                                           # Aplicación web SPA (HTML/CSS/JS vanilla)
 │   ├── css/                                            # Hojas de estilo de vistas y componentes
-│   ├── js/                                             # Controladores de vistas, rutas y consumo de API
+│   ├── js/                                             # Lógica de vistas, rutas y conexión con API
 │   └── index.html                                      # Punto de entrada de la interfaz web
 ├── specs/
 │   └── product/
@@ -180,8 +180,9 @@ proyecto-gps-26-27-ga05/
 │       │   └── spec.md                                 # Historias US-009 a US-013
 │       └── EP-005-administracion-y-seguridad/
 │           └── spec.md                                 # Historias US-014 a US-017
-├── .gitignore                                          # Exclusión de entornos virtuales, caché y archivos temporales
-└── README.md                                           # Presentación del proyecto e integrantes del grupo GA05
+├── .gitignore                                          # Exclusión de entornos virtuales y caché
+├── docker-compose.yml                                  # Orquestación del contenedor MongoDB
+└── README.md                                           # Presentación del proyecto e instrucciones de ejecución
 ```
 
 ---
