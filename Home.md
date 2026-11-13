@@ -445,7 +445,6 @@ Siguiendo el protocolo del *Team Charter*, el equipo mantiene una cadencia fija 
 - **Desarrollo:** Revisión por pares (*Peer Review*) y aprobación de las últimas *Pull Requests* abiertas hacia la rama `develop`. Tras verificar la integración correcta de todos los módulos implementados y comprobar en Jira la vinculación de las ramas, *Smart Commits* y *Pull Requests* en cada tarjeta, se ejecuta la fusión final de la rama `develop` en la rama principal `main`. Se incorporan en la Wiki los informes individuales de cada miembro detallando la gestión realizada dentro de su respectivo equipo liderado y se valida la entrega final de la Práctica 3 el 13 de noviembre de 2026.
 - **Tareas Asignadas:** Completar el *merge* definitivo de `develop` a `main` tras la aprobación cruzada y registrar la entrega de la Práctica 3 en la plataforma docente (Responsables: Álvaro Martín y Jaime Arias).
 
-### ➡️ Siguiente Paso
 ---
 
 [Continuar a la Sección 14: Gestión y Planificación del Proyecto en Jira Software →](Gestión-y-Planificación-del-Proyecto-en-Jira-Software)
