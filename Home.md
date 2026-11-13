@@ -182,6 +182,7 @@ proyecto-gps-26-27-ga05/
 │           └── spec.md                                 # Historias US-014 a US-017
 ├── .gitignore                                          # Exclusión de entornos virtuales, caché y archivos temporales
 └── README.md                                           # Presentación del proyecto e integrantes del grupo GA05
+```
 
 ---
 
