@@ -67,7 +67,7 @@ Una vez volcada la planificación completa (228 h-p de desarrollo distribuidas e
 
 <img width="758" height="855" alt="image" src="https://github.com/user-attachments/assets/912654c6-7070-4152-a383-148d4b25d6ab" />
 
-> *Figura 13.4: Informe de Resumen del proyecto y el equipo de Jira, mostrando el total de las actividades
+> *Figura 13.4: Informe de Resumen del proyecto y el equipo de Jira, mostrando el total de las actividades creadas y asignaciones a los miembros del equipo.*
 ---
 
 ### 13.5. Conclusiones
