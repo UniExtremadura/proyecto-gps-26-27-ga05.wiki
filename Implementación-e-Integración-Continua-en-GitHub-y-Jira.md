@@ -154,7 +154,7 @@ Tras completar la implementación de las 37 subtareas técnicas, aprobar todas l
 <img width="1678" height="683" alt="image" src="https://github.com/user-attachments/assets/9d16f297-9bf5-40bd-be2e-81d899e87a5f" />
 <img width="1677" height="690" alt="image" src="https://github.com/user-attachments/assets/594bc529-ea0d-4ecc-a650-f6af397c2018" />
 
-📸 **[AÑADIR CAPTURA 15.5: Captura final del Tablero / Backlog / Resumen de Jira Software mostrando las tareas completadas en la columna final (`DONE` / `LISTO`) tras finalizar la implementación]**
+> *Figura 15.6, 15.7, 15.8, 15.9, 15.10, 15.11: Resumen todas las tareas completadas tras finalizada la implementación.*
 
 ---
 
