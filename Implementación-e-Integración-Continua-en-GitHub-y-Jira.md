@@ -39,7 +39,9 @@ Se activaron **reglas de protección (*Branch protection rules*)** en GitHub tan
 * **Pull Requests obligatorias y aprobación cruzada:** Para fusionar cualquier rama `feature/` en `develop` (y posteriormente `develop` en `main`), es obligatorio abrir una **Pull Request**, resolver cualquier conflicto de fusión entre archivos compartidos (`app.js`, `extra_routes.py`, `controller.py`, `config.py`) y obtener **1 aprobación explícita (*Approve*)** para develop y **2 aprobaciones explícitas (*Approve*)** para main de otros integrante del grupo.
 * **Limpieza de ramas:** Tras completarse el *merge* de cada Pull Request en `develop`, se elimina la rama `feature/` correspondiente tanto en remoto como en local.
 
-📸 **[AÑADIR CAPTURA 15.2.A: Configuración en GitHub (`Settings -> Branches`) mostrando las reglas de protección activas en `main` y `develop` exigiendo Pull Request y aprobación antes del merge]**
+<img width="592" height="118" alt="image" src="https://github.com/user-attachments/assets/5b27117f-f08f-4d51-8e11-1160f7645b85" />
+
+> *Figura 15.3: Configuración de las reglas de protección de ramas (Branch protection rules) en GitHub para main y develop, exigiendo revisión por pares mediante Pull Request y aprobación explícita antes del merge.*
 
 📸 **[AÑADIR CAPTURA 15.2.B: Pestaña `Pull requests` de GitHub (con filtro `Closed`/`Merged`) o gráfico de red en `Insights -> Network` mostrando las ramas integradas en `develop` y la fusión final en `main`]**
 
