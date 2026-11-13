@@ -12,7 +12,7 @@ En esta sección se documenta la fase de implementación e integración del proy
 
 Para enlazar automáticamente cada Historia de Usuario y subtarea técnica planificada en Jira con el código desarrollado en GitHub, el equipo configuró la aplicación oficial **GitHub for Jira**:
 
-1. **Instalación y vinculación de la organización:** Desde *Aplicaciones $\rightarrow$ Explorar más aplicaciones* en Jira Cloud se instaló **GitHub for Jira** y se solicitó la autorización de conexión con la organización **`UniExtremadura`**.
+1. **Instalación y vinculación de la organización:** Desde *Aplicaciones -> Explorar más aplicaciones* en Jira Cloud se instaló **GitHub for Jira** y se solicitó la autorización de conexión con la organización **`UniExtremadura`**.
 2. **Conexión con el repositorio del proyecto:** Una vez aprobada la solicitud, se vinculó el repositorio compartido **`UniExtremadura/proyecto-gps-26-27-ga05`**, completando la sincronización inicial del historial (*Backfill status: FINISHED*).
 3. **Vinculación automática en el panel de Desarrollo:** Al incluir la clave única de cada incidencia de Jira (`SCRUM-XX`) en el nombre de las ramas, en los mensajes de *commit* y en los títulos de las *Pull Requests*, Jira muestra en tiempo real dentro de cada tarjeta todas las ramas abiertas, *commits* realizados, *Pull Requests* asociadas y horas imputadas.
 
