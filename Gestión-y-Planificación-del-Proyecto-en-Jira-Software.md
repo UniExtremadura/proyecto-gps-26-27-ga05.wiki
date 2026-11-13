@@ -63,8 +63,14 @@ Una vez volcada la planificación completa (228 h-p de desarrollo distribuidas e
 
 ---
 
+### 13.4. Informe del proyecto y el equipo
 
-### 13.4. Conclusiones
+<img width="758" height="855" alt="image" src="https://github.com/user-attachments/assets/912654c6-7070-4152-a383-148d4b25d6ab" />
+
+> *Figura 13.4: Informe de Resumen del proyecto y el equipo de Jira, mostrando el total de las actividades
+---
+
+### 13.5. Conclusiones
 1. **Control visual de dependencias:** El uso de enlaces de tipo *is blocked by* en Jira permite detectar inmediatamente cuellos de botella críticos en la iteración `IT-001`, donde `US-001` y `US-002` actúan como habilitadores arquitectónicos del resto del catálogo.
 2. **Prevención de sobreasignaciones:** Los indicadores de horas por Sprint en el Backlog de Jira confirman que ninguna de las 6 iteraciones supera el techo de 47,5 h-p semanales del equipo, manteniendo un margen de contingencia global de 57 h-p para imprevistos o corrección de errores.
 3. **Alineación entre roles y carga:** Los informes de asignación evidencian una separación clara entre los perfiles con mayor dedicación al código y pruebas (Developer, QA y Tech Lead) y los perfiles centrados en gobierno, priorización y ceremonias ágiles (Product Owner y Scrum Master).
