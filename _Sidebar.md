@@ -30,4 +30,3 @@
   - [16.5. Dashboard y análisis de métricas](16.-Monitorización-con-Grafana-Cloud#165-dashboard-paneles-y-análisis-de-métricas)
   - [16.6. Enlaces públicos y exportación](16.-Monitorización-con-Grafana-Cloud#166-enlaces-públicos-y-exportación-del-dashboard)
   - [16.7. Problemas y reparto de tareas](16.-Monitorización-con-Grafana-Cloud#167-problemas-encontrados-y-reparto-de-tareas)
-- [1321312](Práctica-5.-Monitorización-con-Grafana-Cloud)
