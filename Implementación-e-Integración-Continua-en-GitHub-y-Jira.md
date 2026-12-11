@@ -158,4 +158,4 @@ Tras completar la implementación de las 37 subtareas técnicas, aprobar todas l
 
 ---
 
-[← Volver a Planificación y Gestión en Jira (Sección 14)](Gestión-y-Planificación-del-Proyecto-en-Jira-Software) | [Continuar a la Sección 16: Monitorización con Grafana Cloud](Home)
+[← Volver a Planificación y Gestión en Jira (Sección 14)](Gestión-y-Planificación-del-Proyecto-en-Jira-Software) | [Continuar a la Sección 16: Monitorización con Grafana Cloud](16.-Monitorización-con-Grafana-Cloud)
