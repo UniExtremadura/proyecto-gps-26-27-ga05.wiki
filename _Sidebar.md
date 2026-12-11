@@ -21,4 +21,4 @@
   - [15.3. Smart Commits y Agente IA](Implementación-e-Integración-Continua-en-GitHub-y-Jira#153-trazabilidad-mediante-smart-commits-y-agente-ia)
   - [15.4. Informes de Gestión por Miembro](Implementación-e-Integración-Continua-en-GitHub-y-Jira#154-informes-individuales-de-gestión-por-miembro)
   - [15.5. Estado Final en Jira](Implementación-e-Integración-Continua-en-GitHub-y-Jira#155-estado-final-del-tablero-jira-tras-la-implementación)
-- [Práctica 5. Monitorización con Grafana Cloud](Práctica-5-Monitorización-con-Grafana-Cloud)
+- [Práctica 5. Monitorización con Grafana Cloud](Práctica-5.-Monitorización-con-Grafana-Cloud)
